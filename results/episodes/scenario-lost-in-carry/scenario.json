@@ -1,0 +1,39 @@
+{
+ "scenario": "lost_in_carry",
+ "passed": true,
+ "end": "DONE",
+ "reason": null,
+ "t_end": 22.44,
+ "checks": {
+  "loss noticed in the carry": true,
+  "fingers released before backing off": true,
+  "picks it up again and finishes": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "3.08 P4_GRASP -> P5_SECURE/P5a",
+  "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "4.68 P5_SECURE/P5c -> P6_LIFT",
+  "5.68 P6_LIFT -> P7_CARRY",
+  "6.28 P7_CARRY -> RECOVER/R0 (grasp lost)",
+  "6.28 RECOVER/R0 -> RECOVER/R2",
+  "7.88 RECOVER/R2 -> RECOVER/R3",
+  "8.72 RECOVER/R3 -> P1_PERCEIVE",
+  "8.76 P1_PERCEIVE -> P2_PLAN",
+  "8.80 P2_PLAN -> P3_REACH",
+  "10.00 P3_REACH -> P4_GRASP",
+  "11.96 P4_GRASP -> P5_SECURE/P5a",
+  "13.48 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "14.08 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "14.40 P5_SECURE/P5c -> P6_LIFT",
+  "15.40 P6_LIFT -> P7_CARRY",
+  "16.40 P7_CARRY -> P8_PLACE",
+  "20.20 P8_PLACE -> P9_RELEASE",
+  "21.60 P9_RELEASE -> P10_RETREAT",
+  "22.40 P10_RETREAT -> DONE"
+ ]
+}

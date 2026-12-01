@@ -1,0 +1,19 @@
+{
+ "scenario": "hot_before_grasp",
+ "passed": true,
+ "end": "SAFE/S4",
+ "reason": "thermal",
+ "t_end": 1.2,
+ "checks": {
+  "no grasp started": true,
+  "SAFE for thermal": true,
+  "object untouched": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> SAFE/S0 (thermal)",
+  "1.16 SAFE/S0 -> SAFE/S4"
+ ]
+}

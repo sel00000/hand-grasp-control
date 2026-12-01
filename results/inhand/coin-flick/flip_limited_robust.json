@@ -1,0 +1,380 @@
+{
+ "n": 21,
+ "successes": 3,
+ "per_friction": {
+  "0.3": {
+   "successes": 0,
+   "n": 7,
+   "rise_mm_range": [
+    5.54539266540173,
+    59.83470457873352
+   ],
+   "turnover_range": [
+    0,
+    0
+   ]
+  },
+  "0.5": {
+   "successes": 0,
+   "n": 7,
+   "rise_mm_range": [
+    30.798295027687935,
+    101.931697288493
+   ],
+   "turnover_range": [
+    0,
+    0
+   ]
+  },
+  "0.8": {
+   "successes": 3,
+   "n": 7,
+   "rise_mm_range": [
+    35.03491142444748,
+    71.18653881307547
+   ],
+   "turnover_range": [
+    0,
+    3
+   ]
+  }
+ },
+ "rows": [
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    0.4108850619643628,
+    -0.6906398587083891
+   ],
+   "at_rest": true,
+   "rise_mm": 59.83470457873352,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 53.11485022125636,
+   "landing_on": "hand",
+   "landing_dist_m": 0.03259658472215758,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    -1.377079428191416,
+    -1.4504170934144127
+   ],
+   "at_rest": true,
+   "rise_mm": 5.54539266540173,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 5.757396618778123,
+   "landing_on": "hand",
+   "landing_dist_m": 0.0013591946913913005,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    0.9398107176008175,
+    1.2382667318331653
+   ],
+   "at_rest": true,
+   "rise_mm": 49.00949236982934,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 40.81975506276602,
+   "landing_on": "hand",
+   "landing_dist_m": 0.025276041755712027,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    0.31990732730153953,
+    0.6884896829519953
+   ],
+   "at_rest": true,
+   "rise_mm": 48.76920756235275,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 39.109497788471856,
+   "landing_on": "hand",
+   "landing_dist_m": 0.025322948398612138,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    0.13087497439626855,
+    1.3052172713633046
+   ],
+   "at_rest": true,
+   "rise_mm": 45.636341749961396,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 36.64332851500997,
+   "landing_on": "hand",
+   "landing_dist_m": 0.02387245053053815,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    0.9475606623645964,
+    -1.4917844994895557
+   ],
+   "at_rest": true,
+   "rise_mm": 59.07466015555796,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 61.95081143178663,
+   "landing_on": "hand",
+   "landing_dist_m": 0.04492133839324967,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.3,
+   "dxz_mm": [
+    1.072212829762708,
+    -1.399243274083607
+   ],
+   "at_rest": true,
+   "rise_mm": 58.96547301007324,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 60.74920752549836,
+   "landing_on": "hand",
+   "landing_dist_m": 0.041014778330175417,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    0.6889663392898324,
+    -0.9730331381923231
+   ],
+   "at_rest": true,
+   "rise_mm": 70.53699569474634,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 80.42557260432065,
+   "landing_on": "hand",
+   "landing_dist_m": 0.04889659540510926,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    1.0895367670496598,
+    0.12438366074727508
+   ],
+   "at_rest": true,
+   "rise_mm": 88.37561826032204,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 113.03386784536123,
+   "landing_on": "table",
+   "landing_dist_m": 0.22037888862849175,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    -0.6008643283878456,
+    -0.23193833640702474
+   ],
+   "at_rest": true,
+   "rise_mm": 30.798295027687935,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 115.42154232929536,
+   "landing_on": "hand",
+   "landing_dist_m": 0.029023031143680357,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    -1.415040986563611,
+    -1.1271501705013083
+   ],
+   "at_rest": true,
+   "rise_mm": 66.59816500230676,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 71.3842380596785,
+   "landing_on": "table",
+   "landing_dist_m": 0.17425999175460952,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    0.5118732440808909,
+    0.44156853472275026
+   ],
+   "at_rest": true,
+   "rise_mm": 85.2012449181021,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 119.13233033272775,
+   "landing_on": "table",
+   "landing_dist_m": 0.26072079725541203,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    0.3461553344437617,
+    -0.3489673372143497
+   ],
+   "at_rest": true,
+   "rise_mm": 101.931697288493,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 105.4454326826804,
+   "landing_on": "table",
+   "landing_dist_m": 0.2617418825259734,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.5,
+   "dxz_mm": [
+    1.4916298073676333,
+    1.4425060163286902
+   ],
+   "at_rest": true,
+   "rise_mm": 61.339936492443705,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 69.29612697918998,
+   "landing_on": "hand",
+   "landing_dist_m": 0.047361975277933795,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    0.5566259534420842,
+    0.4513778288034488
+   ],
+   "at_rest": true,
+   "rise_mm": 35.03491142444748,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 84.09682105302886,
+   "landing_on": "hand",
+   "landing_dist_m": 0.020834955343023355,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    0.5653401917128202,
+    -0.3332357280626886
+   ],
+   "at_rest": true,
+   "rise_mm": 57.604010276801134,
+   "turnovers": 0,
+   "sign_changes": 1,
+   "max_tilt_deg": 120.2072213606987,
+   "landing_on": "hand",
+   "landing_dist_m": 0.05366062371508957,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    -1.0947104849327662,
+    0.664465020582245
+   ],
+   "at_rest": true,
+   "rise_mm": 54.83992462222889,
+   "turnovers": 1,
+   "sign_changes": 2,
+   "max_tilt_deg": 124.59293936454745,
+   "landing_on": "hand",
+   "landing_dist_m": 0.02907192786126961,
+   "caught": true,
+   "success": true
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    0.07606296742717765,
+    -0.5692743733231331
+   ],
+   "at_rest": true,
+   "rise_mm": 44.67457774501133,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 112.48411752146524,
+   "landing_on": "hand",
+   "landing_dist_m": 0.027709242965918205,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    -0.0424939235046328,
+    1.168463503047001
+   ],
+   "at_rest": true,
+   "rise_mm": 58.630046966440666,
+   "turnovers": 0,
+   "sign_changes": 0,
+   "max_tilt_deg": 116.6336708541369,
+   "landing_on": "hand",
+   "landing_dist_m": 0.04008266050364178,
+   "caught": false,
+   "success": false
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    1.302130547868749,
+    -0.4266144098727894
+   ],
+   "at_rest": true,
+   "rise_mm": 65.865213323465,
+   "turnovers": 3,
+   "sign_changes": 6,
+   "max_tilt_deg": 125.17697454469983,
+   "landing_on": "table",
+   "landing_dist_m": 0.2415753879253302,
+   "caught": false,
+   "success": true
+  },
+  {
+   "friction": 0.8,
+   "dxz_mm": [
+    0.2145894921892829,
+    -0.5343918267721736
+   ],
+   "at_rest": true,
+   "rise_mm": 71.18653881307547,
+   "turnovers": 1,
+   "sign_changes": 3,
+   "max_tilt_deg": 121.91138935109636,
+   "landing_on": "table",
+   "landing_dist_m": 0.18387875796013523,
+   "caught": false,
+   "success": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "scenario": "thermal_in_carry",
+ "passed": true,
+ "end": "SAFE/S4",
+ "reason": "thermal",
+ "t_end": 11.12,
+ "checks": {
+  "SAFE for thermal": true,
+  "set down, not dropped": true,
+  "object on the table": true,
+  "hand open": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "3.08 P4_GRASP -> P5_SECURE/P5a",
+  "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "4.68 P5_SECURE/P5c -> P6_LIFT",
+  "5.68 P6_LIFT -> P7_CARRY",
+  "5.76 P7_CARRY -> SAFE/S0 (thermal)",
+  "5.84 SAFE/S0 -> SAFE/S1",
+  "9.68 SAFE/S1 -> SAFE/S2",
+  "11.08 SAFE/S2 -> SAFE/S4"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "choices": {
+    "radius": 0.016,
+    "mass": 0.03,
+    "friction": 0.8,
+    "start_hand": [
+      [
+        0.032,
+        -0.024,
+        -0.093
+      ],
+      [
+        -0.01,
+        -0.024,
+        -0.095
+      ]
+    ]
+  },
+  "choices_note": "both balls radius 16 mm, 30 g, sliding friction 0.8 (torsional 0.01, rolling 0.002); start over the finger bases (hand frame); base posture = cup posture of INHAND_COMMON with thumb cmc_abd +0.3 instead of -0.9 (Q_BASE in baoding.py)",
+  "params": {
+    "freq": 0.9411074570041682,
+    "flex_amp": 0.5087790706338843,
+    "flex_off": -0.13450384376984884,
+    "flex_grad": -0.9987970558992157,
+    "wave_dphi": 0.7710960503970481,
+    "pip_ratio": 0.2667500375853859,
+    "abd_amp": 0.2097860093034961,
+    "abd_phase": 4.757510226588179,
+    "abd_off": -0.1278908363482596,
+    "th_flex_amp": 0.30081649345902445,
+    "th_abd_amp": 0.07547639840158697,
+    "th_phase": -3.40199079495705,
+    "th_mcp_amp": 0.15601289360765264,
+    "th_flex_off": -0.30860358096072016,
+    "th_abd_off": 0.22769396551233811
+  },
+  "params_note": "CEM search 2: single nominal start, 8 s rollouts, fitness = net rotation + lift penalty. Meets the success definition at the nominal start (499 deg in 20 s) but 0/10 under perturbation.",
+  "search_fitness": 333.0912320668819,
+  "params_alt_robust": {
+    "freq": 1.1472900227750527,
+    "flex_amp": 0.43527272435402725,
+    "flex_off": -0.1693305314691141,
+    "flex_grad": -0.8345377626958204,
+    "wave_dphi": 0.733952086856857,
+    "pip_ratio": 0.17407525177408276,
+    "abd_amp": 0.13898302291669368,
+    "abd_phase": 6.120016889017915,
+    "abd_off": -0.12336383567929969,
+    "th_flex_amp": 0.2571039300168546,
+    "th_abd_amp": 0.2551915637434427,
+    "th_phase": -2.734541298017434,
+    "th_mcp_amp": 0.16590289985081677,
+    "th_flex_off": -0.3881297326009217,
+    "th_abd_off": 0.21103281378425634
+  },
+  "params_alt_robust_note": "CEM search 3: fitness over 3 perturbed starts. Nominal 301 deg in 20 s (no success), 1/10 success under perturbation, 4/10 keep both balls 20 s. See runs/inhand/baoding/alt_robust_search.",
+  "search_T": 8.0
+}

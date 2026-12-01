@@ -1,0 +1,27 @@
+{
+ "scenario": "no_support",
+ "passed": true,
+ "end": "SAFE/S4",
+ "reason": "no support",
+ "t_end": 15.44,
+ "checks": {
+  "SAFE for no support": true,
+  "never released in the air": true,
+  "held, operator called": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "3.08 P4_GRASP -> P5_SECURE/P5a",
+  "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "4.68 P5_SECURE/P5c -> P6_LIFT",
+  "5.68 P6_LIFT -> P7_CARRY",
+  "8.48 P7_CARRY -> P8_PLACE",
+  "12.36 P8_PLACE -> SAFE/S0 (no support)",
+  "12.40 SAFE/S0 -> SAFE/S3",
+  "15.40 SAFE/S3 -> SAFE/S4"
+ ]
+}

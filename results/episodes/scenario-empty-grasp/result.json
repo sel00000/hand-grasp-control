@@ -1,0 +1,80 @@
+{
+ "success": false,
+ "phase": "SAFE",
+ "sub": "S4",
+ "safe_reason": "no plan",
+ "t_end": 5.640000000000218,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.08,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   0.12,
+   "P2_PLAN -> P3_REACH"
+  ],
+  [
+   1.12,
+   "P3_REACH -> P4_GRASP"
+  ],
+  [
+   4.72,
+   "P4_GRASP -> RECOVER/R0 (timeout)"
+  ],
+  [
+   4.72,
+   "RECOVER/R0 -> RECOVER/R3"
+  ],
+  [
+   5.48,
+   "RECOVER/R3 -> P1_PERCEIVE"
+  ],
+  [
+   5.52,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   5.56,
+   "P2_PLAN -> SAFE/S0 (no plan; after: timeout)"
+  ],
+  [
+   5.6,
+   "SAFE/S0 -> SAFE/S4"
+  ]
+ ],
+ "events": [],
+ "metrics": {
+  "placed": false,
+  "object_final": [
+   2.0,
+   0.0,
+   0.0224
+  ],
+  "peak_contact": 0.0,
+  "peak_support": 0.785,
+  "touching_at_release": null,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": null,
+  "P4_GRASP_s": 3.6,
+  "P4_GRASP_f_mean": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P4_GRASP_f_max": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "peak_force_any": 0.0
+ }
+}

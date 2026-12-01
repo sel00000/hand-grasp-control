@@ -1,0 +1,301 @@
+[
+ {
+  "scenario": "nominal",
+  "passed": true,
+  "end": "DONE",
+  "reason": null,
+  "t_end": 12.84,
+  "checks": {
+   "done": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.68 P6_LIFT -> P7_CARRY",
+   "6.80 P7_CARRY -> P8_PLACE",
+   "10.60 P8_PLACE -> P9_RELEASE",
+   "12.00 P9_RELEASE -> P10_RETREAT",
+   "12.80 P10_RETREAT -> DONE"
+  ]
+ },
+ {
+  "scenario": "empty_grasp",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "no plan",
+  "t_end": 5.64,
+  "checks": {
+   "never claims a grasp": true,
+   "recovers once": true,
+   "then stops: nothing in reach": true,
+   "hand open at the end": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "4.72 P4_GRASP -> RECOVER/R0 (timeout)",
+   "4.72 RECOVER/R0 -> RECOVER/R3",
+   "5.48 RECOVER/R3 -> P1_PERCEIVE",
+   "5.52 P1_PERCEIVE -> P2_PLAN",
+   "5.56 P2_PLAN -> SAFE/S0 (no plan; after: timeout)",
+   "5.60 SAFE/S0 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "moved_before_grasp",
+  "passed": true,
+  "end": "DONE",
+  "reason": null,
+  "t_end": 18.88,
+  "checks": {
+   "first grasp finds nothing": true,
+   "second attempt succeeds": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "4.72 P4_GRASP -> RECOVER/R0 (timeout)",
+   "4.72 RECOVER/R0 -> RECOVER/R3",
+   "5.48 RECOVER/R3 -> P1_PERCEIVE",
+   "5.52 P1_PERCEIVE -> P2_PLAN",
+   "5.56 P2_PLAN -> P3_REACH",
+   "6.76 P3_REACH -> P4_GRASP",
+   "8.68 P4_GRASP -> P5_SECURE/P5a",
+   "9.36 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "9.96 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "10.28 P5_SECURE/P5c -> P6_LIFT",
+   "11.28 P6_LIFT -> P7_CARRY",
+   "12.84 P7_CARRY -> P8_PLACE",
+   "16.64 P8_PLACE -> P9_RELEASE",
+   "18.04 P9_RELEASE -> P10_RETREAT",
+   "18.84 P10_RETREAT -> DONE"
+  ]
+ },
+ {
+  "scenario": "heavy",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "no plan",
+  "t_end": 18.44,
+  "checks": {
+   "force raised or judged beyond the class": true,
+   "never carried": true,
+   "object stays on the table": true,
+   "no drop above 15 mm": true,
+   "ends stopped": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.32 P6_LIFT -> RECOVER/R0 (grasp lost)",
+   "5.32 RECOVER/R0 -> RECOVER/R1",
+   "6.92 RECOVER/R1 -> RECOVER/R2",
+   "8.52 RECOVER/R2 -> RECOVER/R3",
+   "9.12 RECOVER/R3 -> P1_PERCEIVE",
+   "9.16 P1_PERCEIVE -> P2_PLAN",
+   "9.20 P2_PLAN -> P3_REACH",
+   "9.32 P3_REACH -> P4_GRASP",
+   "11.28 P4_GRASP -> P5_SECURE/P5a",
+   "12.80 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "13.40 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "13.72 P5_SECURE/P5c -> P6_LIFT",
+   "14.36 P6_LIFT -> RECOVER/R0 (grasp lost)",
+   "14.36 RECOVER/R0 -> RECOVER/R1",
+   "16.12 RECOVER/R1 -> RECOVER/R2",
+   "17.68 RECOVER/R2 -> RECOVER/R3",
+   "18.28 RECOVER/R3 -> P1_PERCEIVE",
+   "18.32 P1_PERCEIVE -> P2_PLAN",
+   "18.36 P2_PLAN -> SAFE/S0 (no plan; after: grasp lost, grasp lost)",
+   "18.40 SAFE/S0 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "lost_in_carry",
+  "passed": true,
+  "end": "DONE",
+  "reason": null,
+  "t_end": 22.44,
+  "checks": {
+   "loss noticed in the carry": true,
+   "fingers released before backing off": true,
+   "picks it up again and finishes": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.68 P6_LIFT -> P7_CARRY",
+   "6.28 P7_CARRY -> RECOVER/R0 (grasp lost)",
+   "6.28 RECOVER/R0 -> RECOVER/R2",
+   "7.88 RECOVER/R2 -> RECOVER/R3",
+   "8.72 RECOVER/R3 -> P1_PERCEIVE",
+   "8.76 P1_PERCEIVE -> P2_PLAN",
+   "8.80 P2_PLAN -> P3_REACH",
+   "10.00 P3_REACH -> P4_GRASP",
+   "11.96 P4_GRASP -> P5_SECURE/P5a",
+   "13.48 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "14.08 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "14.40 P5_SECURE/P5c -> P6_LIFT",
+   "15.40 P6_LIFT -> P7_CARRY",
+   "16.40 P7_CARRY -> P8_PLACE",
+   "20.20 P8_PLACE -> P9_RELEASE",
+   "21.60 P9_RELEASE -> P10_RETREAT",
+   "22.40 P10_RETREAT -> DONE"
+  ]
+ },
+ {
+  "scenario": "thermal_in_carry",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "thermal",
+  "t_end": 11.12,
+  "checks": {
+   "SAFE for thermal": true,
+   "set down, not dropped": true,
+   "object on the table": true,
+   "hand open": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.68 P6_LIFT -> P7_CARRY",
+   "5.76 P7_CARRY -> SAFE/S0 (thermal)",
+   "5.84 SAFE/S0 -> SAFE/S1",
+   "9.68 SAFE/S1 -> SAFE/S2",
+   "11.08 SAFE/S2 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "hot_before_grasp",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "thermal",
+  "t_end": 1.2,
+  "checks": {
+   "no grasp started": true,
+   "SAFE for thermal": true,
+   "object untouched": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> SAFE/S0 (thermal)",
+   "1.16 SAFE/S0 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "policy_dies",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "command",
+  "t_end": 2.12,
+  "checks": {
+   "stale then dead": true,
+   "SAFE for command": true,
+   "hand ends open or holding nothing": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "1.96 P4_GRASP -> SAFE/S0 (command)",
+   "2.08 SAFE/S0 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "no_support",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "no support",
+  "t_end": 15.44,
+  "checks": {
+   "SAFE for no support": true,
+   "never released in the air": true,
+   "held, operator called": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.68 P6_LIFT -> P7_CARRY",
+   "8.48 P7_CARRY -> P8_PLACE",
+   "12.36 P8_PLACE -> SAFE/S0 (no support)",
+   "12.40 SAFE/S0 -> SAFE/S3",
+   "15.40 SAFE/S3 -> SAFE/S4"
+  ]
+ },
+ {
+  "scenario": "device_fault",
+  "passed": true,
+  "end": "ESTOP",
+  "reason": null,
+  "t_end": 6.12,
+  "checks": {
+   "ESTOP": true,
+   "arm stopped": true,
+   "operator called": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.08 P1_PERCEIVE -> P2_PLAN",
+   "0.12 P2_PLAN -> P3_REACH",
+   "1.12 P3_REACH -> P4_GRASP",
+   "3.08 P4_GRASP -> P5_SECURE/P5a",
+   "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+   "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+   "4.68 P5_SECURE/P5c -> P6_LIFT",
+   "5.68 P6_LIFT -> P7_CARRY",
+   "6.08 P7_CARRY -> ESTOP"
+  ]
+ },
+ {
+  "scenario": "bad_perception",
+  "passed": true,
+  "end": "SAFE/S4",
+  "reason": "perception",
+  "t_end": 0.24,
+  "checks": {
+   "SAFE for perception": true,
+   "nothing moved": true
+  },
+  "transitions": [
+   "0.04 P0_READY -> P1_PERCEIVE",
+   "0.16 P1_PERCEIVE -> SAFE/S0 (perception)",
+   "0.20 SAFE/S0 -> SAFE/S4"
+  ]
+ }
+]

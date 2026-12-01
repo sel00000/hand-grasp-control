@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handctl"
+version = "0.1.0"
+description = "Grasp-carry-place control stack for a 20-DoF hand (sequencer, force regulator, MuJoCo backend)"
+requires-python = ">=3.10"
+dependencies = ["mujoco>=4.0", "numpy", "scipy", "pyyaml", "matplotlib", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["handctl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

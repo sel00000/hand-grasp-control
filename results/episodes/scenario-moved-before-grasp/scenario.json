@@ -1,0 +1,32 @@
+{
+ "scenario": "moved_before_grasp",
+ "passed": true,
+ "end": "DONE",
+ "reason": null,
+ "t_end": 18.88,
+ "checks": {
+  "first grasp finds nothing": true,
+  "second attempt succeeds": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "4.72 P4_GRASP -> RECOVER/R0 (timeout)",
+  "4.72 RECOVER/R0 -> RECOVER/R3",
+  "5.48 RECOVER/R3 -> P1_PERCEIVE",
+  "5.52 P1_PERCEIVE -> P2_PLAN",
+  "5.56 P2_PLAN -> P3_REACH",
+  "6.76 P3_REACH -> P4_GRASP",
+  "8.68 P4_GRASP -> P5_SECURE/P5a",
+  "9.36 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "9.96 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "10.28 P5_SECURE/P5c -> P6_LIFT",
+  "11.28 P6_LIFT -> P7_CARRY",
+  "12.84 P7_CARRY -> P8_PLACE",
+  "16.64 P8_PLACE -> P9_RELEASE",
+  "18.04 P9_RELEASE -> P10_RETREAT",
+  "18.84 P10_RETREAT -> DONE"
+ ]
+}

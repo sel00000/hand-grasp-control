@@ -1,0 +1,512 @@
+{
+ "success_definition": "rotation of the pencil axis about the palm normal (hand x-z plane yaw, unwrapped with period 180 deg) >= 360 deg within 20 s, centre staying inside the hand box all the time",
+ "pencil": {
+  "radius": 0.004,
+  "length": 0.15,
+  "mass": 0.006,
+  "friction": 0.8
+ },
+ "wrist": "palm up, no tilt",
+ "params_x": [
+  1.6304500377069133,
+  -0.23863885949687735,
+  0.11976489398462316,
+  -1.7756301399260408,
+  0.2204942265687584,
+  0.281866812569201,
+  -1.1800148557650716,
+  -0.04208669532272935,
+  0.024060148223645012,
+  2.4725193451732106,
+  -0.100424370603765,
+  0.045004436335791806,
+  0.9795200145835997,
+  -0.3943057659886344,
+  0.24395778755573222,
+  2.4870471181134115,
+  0.29989819050712135,
+  0.3290943884429712,
+  -3.1147225349562917,
+  -0.4207079236534753,
+  0.21932245309403448,
+  1.3212218628046133,
+  -0.16986047115892655,
+  0.15624953100172426,
+  0.13238796283332777,
+  0.2927859183755635,
+  0.07210481153527014,
+  -0.7736001063694029,
+  -0.29466641279500844,
+  0.04395147828660624,
+  1.9518239092624696,
+  0.3241906732579502,
+  0.04760373962371629,
+  0.010728789812607208,
+  -0.12680248789910165,
+  -0.17815228261701613
+ ],
+ "nominal_20s": {
+  "T": 20.0,
+  "friction": 0.8,
+  "dpos_mm": [
+   0.0,
+   0.0
+  ],
+  "rotation_deg": 35.53568228247351,
+  "max_abs_rotation_deg_in_hand": 35.72039580691858,
+  "dropped": false,
+  "t_drop": null,
+  "rate_deg_per_s": 1.776784114123437,
+  "yaw_deg_every_1s": [
+   0.0,
+   4.343009509629844,
+   11.802137328442543,
+   18.0935552764369,
+   19.98755236738977,
+   20.379003830796357,
+   19.14686534253443,
+   24.213945577037766,
+   29.37040247166783,
+   32.3520923906387,
+   35.65312280557259,
+   35.29975216123135,
+   35.53629533743615,
+   35.693064363317404,
+   35.50441343010728,
+   35.60030081667226,
+   35.669352144490794,
+   35.519790005978436,
+   35.66071594067207,
+   35.32840278204907
+  ],
+  "centre_hand_final": [
+   0.016739711279557024,
+   -0.01309986407815887,
+   -0.10924182679826522
+  ],
+  "peak_joint_speed_rad_s": 2.7937668150863266,
+  "success_360_no_drop": false
+ },
+ "nominal_60s": {
+  "T": 60.0,
+  "friction": 0.8,
+  "dpos_mm": [
+   0.0,
+   0.0
+  ],
+  "rotation_deg": 35.50480343910505,
+  "max_abs_rotation_deg_in_hand": 35.72429342824586,
+  "dropped": false,
+  "t_drop": null,
+  "rate_deg_per_s": 0.5917467239855918,
+  "centre_hand_final": [
+   0.01711618099735928,
+   -0.013259458022459807,
+   -0.10934602441263443
+  ],
+  "peak_joint_speed_rad_s": 2.7937668150863266,
+  "success_360_no_drop": false
+ },
+ "yaw_deg_every_1s_60s": [
+  0.0,
+  4.343009509629844,
+  11.802137328442543,
+  18.0935552764369,
+  19.98755236738977,
+  20.379003830796357,
+  19.14686534253443,
+  24.213945577037766,
+  29.37040247166783,
+  32.3520923906387,
+  35.65312280557259,
+  35.29975216123135,
+  35.53629533743615,
+  35.693064363317404,
+  35.50441343010728,
+  35.60030081667226,
+  35.669352144490794,
+  35.519790005978436,
+  35.66071594067207,
+  35.32840278204907,
+  35.53128084888078,
+  35.72127803074727,
+  35.472366835516446,
+  35.5826915611872,
+  35.67446745797364,
+  35.50540567453942,
+  35.63113965286734,
+  35.499979299206785,
+  35.5213671782524,
+  35.681092271191154,
+  35.324170476924195,
+  35.55373207319148,
+  35.67311918208137,
+  35.50986914577298,
+  35.602071903927175,
+  35.63771863928687,
+  35.5239981615384,
+  35.66531077108187,
+  35.284698279048555,
+  35.51836665510949,
+  35.68853579679907,
+  35.4962465411971,
+  35.59212426463546,
+  35.65480296938984,
+  35.51136317648117,
+  35.64395490171011,
+  35.4124859749634,
+  35.52734399478489,
+  35.69012544734576,
+  35.39586573604518,
+  35.562744220786406,
+  35.6643836196625,
+  35.508325712636704,
+  35.616065499760644,
+  35.5658703137318,
+  35.545588775867856,
+  35.66905516800008,
+  35.325372556702625,
+  35.53841849343864,
+  35.689094769783615
+ ],
+ "robustness_10_runs": {
+  "runs": [
+   {
+    "friction": 0.5204867619680973,
+    "dpos_mm": [
+     0.8217701239287256,
+     -1.3812797174167781
+    ],
+    "rotation_deg": 35.318494188822235,
+    "max_abs_rotation_deg_in_hand": 35.515691123303974,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.765924709440875
+   },
+   {
+    "friction": 0.9563777886388609,
+    "dpos_mm": [
+     -2.9008341868288254,
+     1.879621435201635
+    ],
+    "rotation_deg": 19.578834101721746,
+    "max_abs_rotation_deg_in_hand": 19.79526493870783,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 0.978941705085956
+   },
+   {
+    "friction": 0.7718124957327115,
+    "dpos_mm": [
+     0.6398146546030791,
+     1.3769793659039906
+    ],
+    "rotation_deg": 21.307628477888947,
+    "max_abs_rotation_deg_in_hand": 22.869889017970713,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.0653814238943045
+   },
+   {
+    "friction": 0.501369250085074,
+    "dpos_mm": [
+     2.610434542726609,
+     1.8951213247291927
+    ],
+    "rotation_deg": 21.735346408512545,
+    "max_abs_rotation_deg_in_hand": 23.524090479113287,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.0867673204254815
+   },
+   {
+    "friction": 0.864827723214972,
+    "dpos_mm": [
+     2.144425659525416,
+     -2.798486548167214
+    ],
+    "rotation_deg": 35.28420644821461,
+    "max_abs_rotation_deg_in_hand": 35.390675756541555,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.764210322410494
+   },
+   {
+    "friction": 0.7707306101245459,
+    "dpos_mm": [
+     -1.9460662763846461,
+     2.1790735340993197
+    ],
+    "rotation_deg": 19.618055077437113,
+    "max_abs_rotation_deg_in_hand": 19.825871534146867,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 0.9809027538717241
+   },
+   {
+    "friction": 0.5141598355727315,
+    "dpos_mm": [
+     -1.2017286567756913,
+     -0.4638766728140495
+    ],
+    "rotation_deg": 18.361520685138558,
+    "max_abs_rotation_deg_in_hand": 18.553509043555366,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 0.9180760342568047
+   },
+   {
+    "friction": 0.823594755787125,
+    "dpos_mm": [
+     -2.2543003410026166,
+     1.0237464881617817
+    ],
+    "rotation_deg": 19.224362236474224,
+    "max_abs_rotation_deg_in_hand": 19.42280103085262,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 0.9612181118235823
+   },
+   {
+    "friction": 0.9986049678946055,
+    "dpos_mm": [
+     0.6923106688875234,
+     -0.6979346744286994
+    ],
+    "rotation_deg": 35.371369180220796,
+    "max_abs_rotation_deg_in_hand": 35.475145222307816,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.7685684590108026
+   },
+   {
+    "friction": 0.8252296381339081,
+    "dpos_mm": [
+     2.8850120326573805,
+     1.1132519068841684
+    ],
+    "rotation_deg": 36.091891447455396,
+    "max_abs_rotation_deg_in_hand": 36.181251223385836,
+    "dropped": false,
+    "t_drop": null,
+    "rate_deg_per_s": 1.8045945723725278
+   }
+  ],
+  "n_dropped": 0,
+  "rotation_deg_mean": 26.189170825188615,
+  "rotation_deg_min": 18.361520685138558,
+  "rotation_deg_max": 36.091891447455396,
+  "n_ge_360": 0
+ },
+ "verdict": "FAIL: no full turn; the open-loop gait turns the pencil by a bounded angle and then holds it at a stable orientation",
+ "roll": {
+  "verdict": "NOT a genuine success. Controlled rolling inside the pinch reaches about 125-150 deg (t 0.9-2.4 s, one stroke). At t about 2.5 s the pencil squirts out of the pinch and spins about 650 deg in free flight while falling onto the extended ring / pinky fingers, where it rests. The automatic numbers below (roll_max 828 deg, success_360 true) count that ejection spin and must not be read as rolling. Robustness: 8/10 runs the pencil leaves the hand box, 1/10 stays held (115 deg).",
+  "controlled_roll_in_pinch_deg": 148,
+  "task": "rotation of the pencil about its own long axis, pinched between thumb pad and index / middle pads",
+  "success_definition": ">= 360 deg in one direction within 20 s, not dropped (held or resting on the hand at the end)",
+  "pencil": {
+   "radius": 0.004,
+   "length": 0.12,
+   "mass": 0.006,
+   "friction": 1.0
+  },
+  "wrist": "palm up, no tilt",
+  "controller_feedback": "none (open loop)",
+  "params_x": [
+   1.1050469465120163,
+   1.8142344416198792,
+   0.27629021301911394,
+   -0.28344350501467597,
+   -0.2867509415389772,
+   -0.3730241491103557,
+   0.6868833717261927,
+   0.19541963285455802,
+   0.39092792136297677,
+   -0.2629646185080563
+  ],
+  "nominal_10s": {
+   "T": 10.0,
+   "friction": 1.0,
+   "dpos_mm": [
+    0.0,
+    0.0
+   ],
+   "roll_at_stroke_end_deg": -138.70764290965704,
+   "roll_max_one_direction_deg": 828.5234690346576,
+   "roll_final_deg": -761.8005241881895,
+   "state_final": "on_hand",
+   "t_left_pinch": 2.669999999999817,
+   "stroke": "one stroke",
+   "stroke_time_s": 1.8142344416198792,
+   "roll_deg_every_0.5s": [
+    -12.790187227137842,
+    0.0,
+    -17.468952597164204,
+    -91.06568603365892,
+    -121.35792348568819,
+    -247.79543684322664,
+    -785.3578639396841,
+    -783.7898623177531,
+    -782.2119147288244,
+    -780.6208924877773,
+    -779.0164908920348,
+    -777.3984209946348,
+    -775.7664089860763,
+    -774.1052024876647,
+    -772.3743698018893,
+    -770.6108186024103,
+    -768.8224319274926,
+    -766.9868049853269,
+    -765.1478277272327,
+    -763.4520836328996
+   ],
+   "centre_hand_final": [
+    -0.014858312558615408,
+    -0.004246861222296222,
+    -0.12390674049542662
+   ],
+   "peak_joint_speed_rad_s": 0.876894494925895,
+   "success_360": true
+  },
+  "nominal_20s": {
+   "T": 20.0,
+   "friction": 1.0,
+   "dpos_mm": [
+    0.0,
+    0.0
+   ],
+   "roll_at_stroke_end_deg": -138.70764290965704,
+   "roll_max_one_direction_deg": 828.5234690346576,
+   "roll_final_deg": -721.614858307927,
+   "state_final": "on_hand",
+   "t_left_pinch": 2.669999999999817,
+   "stroke": "one stroke",
+   "stroke_time_s": 1.8142344416198792,
+   "centre_hand_final": [
+    -0.011814220622521536,
+    -0.003434628545839933,
+    -0.1220693894618567
+   ],
+   "peak_joint_speed_rad_s": 0.876894494925895,
+   "success_360": true
+  },
+  "robustness_10_runs": {
+   "runs": [
+    {
+     "friction": 0.5204867619680973,
+     "dpos_mm": [
+      0.8217701239287256,
+      -1.3812797174167781
+     ],
+     "roll_max_one_direction_deg": 880.9393038023184,
+     "roll_final_deg": -792.1365881806611,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.9563777886388609,
+     "dpos_mm": [
+      -2.9008341868288254,
+      1.879621435201635
+     ],
+     "roll_max_one_direction_deg": 1163.5238250031366,
+     "roll_final_deg": -1161.2188586963232,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.7718124957327115,
+     "dpos_mm": [
+      0.6398146546030791,
+      1.3769793659039906
+     ],
+     "roll_max_one_direction_deg": 970.3226874879333,
+     "roll_final_deg": -968.0365743046331,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.501369250085074,
+     "dpos_mm": [
+      2.610434542726609,
+      1.8951213247291927
+     ],
+     "roll_max_one_direction_deg": 828.664995404334,
+     "roll_final_deg": -724.4951818955785,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.864827723214972,
+     "dpos_mm": [
+      2.144425659525416,
+      -2.798486548167214
+     ],
+     "roll_max_one_direction_deg": 115.40361434454552,
+     "roll_final_deg": -111.61394189364476,
+     "state_final": "held",
+     "success_360": false
+    },
+    {
+     "friction": 0.7707306101245459,
+     "dpos_mm": [
+      -1.9460662763846461,
+      2.1790735340993197
+     ],
+     "roll_max_one_direction_deg": 1046.7611519753539,
+     "roll_final_deg": -1046.0182365178523,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.5141598355727315,
+     "dpos_mm": [
+      -1.2017286567756913,
+      -0.4638766728140495
+     ],
+     "roll_max_one_direction_deg": 791.8451289019436,
+     "roll_final_deg": -752.6912437549162,
+     "state_final": "on_hand",
+     "success_360": true
+    },
+    {
+     "friction": 0.823594755787125,
+     "dpos_mm": [
+      -2.2543003410026166,
+      1.0237464881617817
+     ],
+     "roll_max_one_direction_deg": 844.6642210257215,
+     "roll_final_deg": -839.7687172613429,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.9986049678946055,
+     "dpos_mm": [
+      0.6923106688875234,
+      -0.6979346744286994
+     ],
+     "roll_max_one_direction_deg": 729.3655282864036,
+     "roll_final_deg": -570.0228081196849,
+     "state_final": "dropped",
+     "success_360": false
+    },
+    {
+     "friction": 0.8252296381339081,
+     "dpos_mm": [
+      2.8850120326573805,
+      1.1132519068841684
+     ],
+     "roll_max_one_direction_deg": 915.2697944705786,
+     "roll_final_deg": -909.3839912628625,
+     "state_final": "dropped",
+     "success_360": false
+    }
+   ],
+   "n_success": 1,
+   "n_dropped": 8,
+   "roll_max_deg_mean": 828.676025070227,
+   "roll_max_deg_min": 115.40361434454552
+  }
+ }
+}

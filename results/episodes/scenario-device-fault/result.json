@@ -1,0 +1,167 @@
+{
+ "success": false,
+ "phase": "ESTOP",
+ "sub": "",
+ "safe_reason": null,
+ "t_end": 6.1200000000003785,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.08,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   0.12,
+   "P2_PLAN -> P3_REACH"
+  ],
+  [
+   1.12,
+   "P3_REACH -> P4_GRASP"
+  ],
+  [
+   3.08,
+   "P4_GRASP -> P5_SECURE/P5a"
+  ],
+  [
+   3.76,
+   "P5_SECURE/P5a -> P5_SECURE/P5b"
+  ],
+  [
+   4.36,
+   "P5_SECURE/P5b -> P5_SECURE/P5c"
+  ],
+  [
+   4.68,
+   "P5_SECURE/P5c -> P6_LIFT"
+  ],
+  [
+   5.68,
+   "P6_LIFT -> P7_CARRY"
+  ],
+  [
+   6.08,
+   "P7_CARRY -> ESTOP"
+  ]
+ ],
+ "events": [
+  [
+   2.726,
+   "CONTACT_ONSET",
+   0
+  ],
+  [
+   2.756,
+   "CONTACT_ONSET",
+   1
+  ],
+  [
+   2.762,
+   "CONTACT_ONSET",
+   2
+  ],
+  [
+   2.848,
+   "CONTACT_CONFIRMED",
+   0
+  ],
+  [
+   2.878,
+   "CONTACT_CONFIRMED",
+   1
+  ],
+  [
+   2.884,
+   "CONTACT_CONFIRMED",
+   2
+  ],
+  [
+   6.04,
+   "FAULT",
+   null
+  ],
+  [
+   6.444,
+   "LOST",
+   0
+  ]
+ ],
+ "metrics": {
+  "placed": false,
+  "object_final": [
+   0.0958,
+   0.0357,
+   0.4224
+  ],
+  "peak_contact": 2.729,
+  "peak_support": 9.261,
+  "touching_at_release": null,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": null,
+  "P4_GRASP_s": 1.96,
+  "P4_GRASP_f_mean": [
+   0.288,
+   0.128,
+   0.126,
+   0.0,
+   0.0
+  ],
+  "P4_GRASP_f_max": [
+   1.722,
+   0.831,
+   0.768,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_s": 1.6,
+  "P5_SECURE_f_mean": [
+   2.025,
+   0.991,
+   0.945,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_f_max": [
+   2.435,
+   1.121,
+   1.101,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_s": 1.0,
+  "P6_LIFT_f_mean": [
+   1.826,
+   0.969,
+   0.861,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_f_max": [
+   1.926,
+   1.006,
+   0.894,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_s": 0.4,
+  "P7_CARRY_f_mean": [
+   1.615,
+   0.845,
+   0.728,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_f_max": [
+   1.947,
+   0.996,
+   0.907,
+   0.0,
+   0.0
+  ],
+  "carry_slip_mm": 5.56,
+  "peak_force_any": 2.435
+ }
+}

@@ -1,0 +1,24 @@
+# Parameter overrides for handctl. Every key is optional; what is not listed keeps the default written in
+# handctl/params.py (the initial values of docs/design.md B.13 plus the findings of the simulation, docs 02 E).
+# Use:  python -m handctl.tools.run_episode --config configs/default.yaml
+#
+# The groups mirror the layers:
+#   regulator   L1  force cap, contact detection, hold, release           (500 Hz)
+#   supervisor  L1  watchdog and temperature thresholds
+#   sequencer   L3  phase time limits, ladder, recovery                   (25 Hz)
+#   script      L2  scripted commander: speeds of the pre-shape, closing, lift
+#   arm             wrist pose servo that stands in for the arm
+#   sim             MuJoCo backend: time step, joint friction, contact friction, tactile module
+#
+# Examples (remove the leading "# " to use):
+#
+# regulator:
+#   force_target: {GENTLE: 0.5, FIRM: 1.0, POWER: 1.0}   # N per finger at ladder scale 1
+#   use_tactile: true                                    # needs sim.tactile: true
+# sim:
+#   tactile: true
+#   kp_scale: 5.0            # joint stiffness as a multiple of the vendor model's
+#   joint_frictionloss: 0.006
+# sequencer:
+#   t_hold_max: 30.0
+{}

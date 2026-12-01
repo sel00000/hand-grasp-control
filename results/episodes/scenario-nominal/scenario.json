@@ -1,0 +1,25 @@
+{
+ "scenario": "nominal",
+ "passed": true,
+ "end": "DONE",
+ "reason": null,
+ "t_end": 12.84,
+ "checks": {
+  "done": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "3.08 P4_GRASP -> P5_SECURE/P5a",
+  "3.76 P5_SECURE/P5a -> P5_SECURE/P5b",
+  "4.36 P5_SECURE/P5b -> P5_SECURE/P5c",
+  "4.68 P5_SECURE/P5c -> P6_LIFT",
+  "5.68 P6_LIFT -> P7_CARRY",
+  "6.80 P7_CARRY -> P8_PLACE",
+  "10.60 P8_PLACE -> P9_RELEASE",
+  "12.00 P9_RELEASE -> P10_RETREAT",
+  "12.80 P10_RETREAT -> DONE"
+ ]
+}

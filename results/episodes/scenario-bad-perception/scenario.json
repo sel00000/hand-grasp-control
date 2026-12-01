@@ -1,0 +1,16 @@
+{
+ "scenario": "bad_perception",
+ "passed": true,
+ "end": "SAFE/S4",
+ "reason": "perception",
+ "t_end": 0.24,
+ "checks": {
+  "SAFE for perception": true,
+  "nothing moved": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.16 P1_PERCEIVE -> SAFE/S0 (perception)",
+  "0.20 SAFE/S0 -> SAFE/S4"
+ ]
+}

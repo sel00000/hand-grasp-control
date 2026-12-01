@@ -1,0 +1,20 @@
+{
+ "T_requested": 20.0,
+ "T_simulated": 20.000000000002192,
+ "both_in_hand_until": 20.000000000002192,
+ "both_in_hand_whole_run": true,
+ "rotation_deg": 301.4314351558719,
+ "rotation_signed_deg": -301.4314351558719,
+ "max_abs_rotation_deg": 309.824157544832,
+ "rate_deg_per_s": 15.071571757791943,
+ "t_reach_360": null,
+ "ball_distance_mm_min_max": [
+  30.436901499737147,
+  53.78577711164413
+ ],
+ "max_height_above_palm_mm": 36.88459615158299,
+ "friction": 0.8,
+ "peak_joint_speed_rad_s": 6.541352883486939,
+ "peak_target_speed_rad_s": 5.755023945769283,
+ "success": false
+}

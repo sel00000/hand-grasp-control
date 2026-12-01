@@ -1,0 +1,59 @@
+{
+  "note": "Sampling MPC for two balls rolled around each other on the upturned palm (handctl/inhand/baoding_mpc.py). Balls, start and base posture from baoding.py; the planner's model is always nominal: r 16 mm, 30 g, ObjectSpec friction 0.8 with friction_rules=False, i.e. the REAL contact frictions are ball-hand 1.0 (MuJoCo takes the larger of the pad 1.0 and the ball 0.8) and ball-ball 0.8.",
+  "robustness_note": "--robust --mode start: start +-3 mm only, plant nominal. --robust --mode mismatch: start +-3 mm, plant balls with friction_rules=True and friction drawn from 0.5-1.0 (so it is the friction of ball-hand AND ball-ball contact) and mass 30 g +-20 %; the planner keeps the nominal model.",
+  "mpc": {
+    "horizon": 5,
+    "plan_dt": 0.1,
+    "samples": 24,
+    "sigma": [0.15, 0.15, 0.15, 0.15, 0.08, 0.12, 0.12, 0.12],
+    "beta": 0.6,
+    "gamma": 3.0,
+    "gamma_normalized": true,
+    "rate_limit": 6.0,
+    "shift_fill": "last",
+    "workers": 2
+  },
+  "problem": {
+    "action": "syn8",
+    "action_note": "offsets added to the base posture: flexion synergy of index, middle, ring, pinky (mcp 1, pip 0.6, dip 0.36), common finger abduction, thumb cmc_flex, thumb cmc_abd, thumb mcp+ip",
+    "direction": -1,
+    "direction_note": "the pair angle atan2(dz, dx) of (ball2 - object) in the hand frame must DECREASE (same sense as the open-loop gait)",
+    "prior_scale": 0.5,
+    "prior_note": "joint targets vary around Q_BASE + 0.5 * (open-loop gait of baoding.py - Q_BASE)",
+    "margin": 0.008,
+    "center_hand": [0.011, -0.022, -0.094],
+    "weights": {
+      "progress": 1.0,
+      "progress_cap_deg_s": 90.0,
+      "height": 2.0,
+      "height_free": 0.004,
+      "overlap": 1.0,
+      "d_min_mm": 30.0,
+      "apart": 1.0,
+      "d_max_mm": 45.0,
+      "center": 0.3,
+      "center_free_mm": 12.0,
+      "leave": 500.0,
+      "speed": 1.0
+    }
+  },
+  "default_note": "the default (no --variant) = the former variant long_prior05: H 5 x 0.1 s, K 24, prior 0.5. 20 s nominal results of all variants tried (seed 0): syn8 no prior H3 K16 -104 deg/5 s; long (no prior) -141/8 s; prior05 (H3 K16) ball left at 13.2 s; prior07 (H3) ball left at 6.2 s; long_prior05 -151 deg, in hand 20 s, max 7.6 mm; long_prior05_c -256 deg, in hand 20 s, max 15.0 mm; long_prior08 ball left at 19.2 s; long_prior05_track ball left at 17.7 s. Variants with prior_scale 0 explicitly set the old base.",
+  "variants": {
+    "short_noprior": {"mpc": {"horizon": 3, "samples": 16}, "problem": {"prior_scale": 0.0}},
+    "prior05": {"mpc": {"horizon": 3, "samples": 16}, "problem": {"prior_scale": 0.5}},
+    "prior07": {"mpc": {"horizon": 3, "samples": 16}, "problem": {"prior_scale": 0.7}},
+    "long": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.0}},
+    "track": {"mpc": {"horizon": 5, "samples": 24},
+              "problem": {"prior_scale": 0.0, "weights": {"track": 0.05, "track_lead_deg": 30.0, "track_rate_deg_s": 30.0, "track_diam_mm": 40.0}}},
+    "track_wide": {"mpc": {"horizon": 5, "samples": 24, "sigma": [0.3, 0.3, 0.3, 0.3, 0.15, 0.2, 0.2, 0.2]},
+              "problem": {"prior_scale": 0.0, "weights": {"track": 0.05, "track_lead_deg": 30.0, "track_rate_deg_s": 30.0, "track_diam_mm": 40.0}}},
+    "track_prior05": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.5,
+              "weights": {"track": 0.05, "track_lead_deg": 30.0, "track_rate_deg_s": 30.0, "track_diam_mm": 40.0}}},
+    "long_prior05": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.5}},
+    "long_prior05_c": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.5,
+              "weights": {"center": 1.0, "center_free_mm": 8.0}}},
+    "long_prior05_track": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.5,
+              "weights": {"track": 0.05, "track_lead_deg": 30.0, "track_rate_deg_s": 30.0, "track_diam_mm": 40.0}}},
+    "long_prior08": {"mpc": {"horizon": 5, "samples": 24}, "problem": {"prior_scale": 0.8}}
+  }
+}

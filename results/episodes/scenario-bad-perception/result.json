@@ -1,0 +1,37 @@
+{
+ "success": false,
+ "phase": "SAFE",
+ "sub": "S4",
+ "safe_reason": "perception",
+ "t_end": 0.24000000000000019,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.16,
+   "P1_PERCEIVE -> SAFE/S0 (perception)"
+  ],
+  [
+   0.2,
+   "SAFE/S0 -> SAFE/S4"
+  ]
+ ],
+ "events": [],
+ "metrics": {
+  "placed": null,
+  "object_final": [
+   0.0,
+   0.0,
+   0.4224
+  ],
+  "peak_contact": 0.0,
+  "peak_support": 0.785,
+  "touching_at_release": null,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": null,
+  "peak_force_any": 0.0
+ }
+}

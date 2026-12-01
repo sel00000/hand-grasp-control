@@ -1,0 +1,202 @@
+[
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 6.130000000000582,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 109.45375412483389,
+  "rotation_signed_deg": -109.45375412483389,
+  "max_abs_rotation_deg": 109.45375412483389,
+  "rate_deg_per_s": 17.855424816447552,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   28.90322070027228,
+   78.26162135651883
+  ],
+  "max_height_above_palm_mm": 53.19380845704438,
+  "friction": 0.9138512969102208,
+  "peak_joint_speed_rad_s": 12.428234379405955,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 16.78999999999827,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 450.1440852216364,
+  "rotation_signed_deg": -450.1440852216364,
+  "max_abs_rotation_deg": 450.1440852216364,
+  "rate_deg_per_s": 26.810249268712493,
+  "t_reach_360": 15.639999999996865,
+  "ball_distance_mm_min_max": [
+   28.614520469051385,
+   93.17292795893826
+  ],
+  "max_height_above_palm_mm": 48.285623699555074,
+  "friction": 0.5939505366833018,
+  "peak_joint_speed_rad_s": 11.695035611292049,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 7.570000000000911,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 268.67299999569644,
+  "rotation_signed_deg": -268.67299999569644,
+  "max_abs_rotation_deg": 268.67299999569644,
+  "rate_deg_per_s": 35.491809774856556,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   30.750289926003653,
+   98.67928921193014
+  ],
+  "max_height_above_palm_mm": 35.31465535512662,
+  "friction": 0.739525649070417,
+  "peak_joint_speed_rad_s": 11.838427257652384,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 2.979999999999716,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 52.119144535464,
+  "rotation_signed_deg": -52.119144535464,
+  "max_abs_rotation_deg": 57.94342311623666,
+  "rate_deg_per_s": 17.489645817271466,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   31.3498188943066,
+   68.46162800582286
+  ],
+  "max_height_above_palm_mm": 49.32797091615899,
+  "friction": 0.9009506034929036,
+  "peak_joint_speed_rad_s": 12.405329411567356,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 18.91000000000086,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 458.354504365521,
+  "rotation_signed_deg": -458.354504365521,
+  "max_abs_rotation_deg": 459.43997512155534,
+  "rate_deg_per_s": 24.238736349312543,
+  "t_reach_360": 17.69999999999938,
+  "ball_distance_mm_min_max": [
+   30.249752324800877,
+   88.02461104136512
+  ],
+  "max_height_above_palm_mm": 53.14232979358213,
+  "friction": 0.7042366027099993,
+  "peak_joint_speed_rad_s": 11.785518196519895,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 20.000000000002192,
+  "both_in_hand_whole_run": true,
+  "rotation_deg": 283.5325168995259,
+  "rotation_signed_deg": -283.5325168995259,
+  "max_abs_rotation_deg": 283.5325168995259,
+  "rate_deg_per_s": 14.17662584497474,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   28.603657792742734,
+   91.0745406009922
+  ],
+  "max_height_above_palm_mm": 50.08473320645026,
+  "friction": 0.8371619652522468,
+  "peak_joint_speed_rad_s": 11.633312846025511,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 6.140000000000585,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 272.3071569611408,
+  "rotation_signed_deg": -272.3071569611408,
+  "max_abs_rotation_deg": 272.3071569611408,
+  "rate_deg_per_s": 44.34969983080046,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   31.0886722318334,
+   101.40016065705265
+  ],
+  "max_height_above_palm_mm": 63.00205206802101,
+  "friction": 0.5026326522827873,
+  "peak_joint_speed_rad_s": 11.784200651498832,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 8.270000000000524,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 280.4231641352141,
+  "rotation_signed_deg": -280.4231641352141,
+  "max_abs_rotation_deg": 280.4231641352141,
+  "rate_deg_per_s": 33.908484175960865,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   30.378828212927306,
+   91.68210880204748
+  ],
+  "max_height_above_palm_mm": 58.10378158209684,
+  "friction": 0.7189409365613995,
+  "peak_joint_speed_rad_s": 12.304175648066673,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 7.540000000000927,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 261.27396422806436,
+  "rotation_signed_deg": -261.27396422806436,
+  "max_abs_rotation_deg": 261.27396422806436,
+  "rate_deg_per_s": 34.651719393638224,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   30.10111866544101,
+   125.7589369713375
+  ],
+  "max_height_above_palm_mm": 39.0344821700825,
+  "friction": 0.9301968245914423,
+  "peak_joint_speed_rad_s": 11.78467563555705,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ },
+ {
+  "T_requested": 20.0,
+  "T_simulated": 20.000000000002192,
+  "both_in_hand_until": 7.760000000000805,
+  "both_in_hand_whole_run": false,
+  "rotation_deg": 218.32749102776435,
+  "rotation_signed_deg": -218.32749102776435,
+  "max_abs_rotation_deg": 243.4525889620588,
+  "rate_deg_per_s": 28.134985957183208,
+  "t_reach_360": null,
+  "ball_distance_mm_min_max": [
+   30.36571009919485,
+   131.37609277169557
+  ],
+  "max_height_above_palm_mm": 46.87984879952268,
+  "friction": 0.8445182398905655,
+  "peak_joint_speed_rad_s": 11.83825753124963,
+  "peak_target_speed_rad_s": 6.012480074149595,
+  "success": false
+ }
+]

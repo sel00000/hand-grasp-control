@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Simulation outputs (the tools write here)
+runs/
+MUJOCO_LOG.TXT
+
+# Hand model files are not part of this repository (see "About the hand" in README.md)
+assets/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

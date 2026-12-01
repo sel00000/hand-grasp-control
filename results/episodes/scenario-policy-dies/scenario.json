@@ -1,0 +1,20 @@
+{
+ "scenario": "policy_dies",
+ "passed": true,
+ "end": "SAFE/S4",
+ "reason": "command",
+ "t_end": 2.12,
+ "checks": {
+  "stale then dead": true,
+  "SAFE for command": true,
+  "hand ends open or holding nothing": true
+ },
+ "transitions": [
+  "0.04 P0_READY -> P1_PERCEIVE",
+  "0.08 P1_PERCEIVE -> P2_PLAN",
+  "0.12 P2_PLAN -> P3_REACH",
+  "1.12 P3_REACH -> P4_GRASP",
+  "1.96 P4_GRASP -> SAFE/S0 (command)",
+  "2.08 SAFE/S0 -> SAFE/S4"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "x": [
+  1.6304500377069133,
+  -0.23863885949687735,
+  0.11976489398462316,
+  -1.7756301399260408,
+  0.2204942265687584,
+  0.281866812569201,
+  -1.1800148557650716,
+  -0.04208669532272935,
+  0.024060148223645012,
+  2.4725193451732106,
+  -0.100424370603765,
+  0.045004436335791806,
+  0.9795200145835997,
+  -0.3943057659886344,
+  0.24395778755573222,
+  2.4870471181134115,
+  0.29989819050712135,
+  0.3290943884429712,
+  -3.1147225349562917,
+  -0.4207079236534753,
+  0.21932245309403448,
+  1.3212218628046133,
+  -0.16986047115892655,
+  0.15624953100172426,
+  0.13238796283332777,
+  0.2927859183755635,
+  0.07210481153527014,
+  -0.7736001063694029,
+  -0.29466641279500844,
+  0.04395147828660624,
+  1.9518239092624696,
+  0.3241906732579502,
+  0.04760373962371629,
+  0.010728789812607208,
+  -0.12680248789910165,
+  -0.17815228261701613
+ ],
+ "fitness": 0.9028936645672411,
+ "fit_T": 10.0,
+ "pencil": {
+  "radius": 0.004,
+  "length": 0.15,
+  "mass": 0.006,
+  "friction": 0.8
+ },
+ "friction_range": [
+  0.5,
+  1.0
+ ],
+ "wrist": "palm up, not tilted",
+ "note": "best of 3 CEM runs (search 3, 10 s horizon). Capsule pencil r 4 mm, 150 mm, 6 g, friction 0.8 (0.5-1.0 in robustness). Result: turns ~36 deg in 10 s, then holds still on the knuckle line; no drop in 60 s. Not a success (needs 360 deg).",
+ "layout": "x[0] freq; 4 fingers x (flex off, amp, phase, abd off, amp, phase); thumb (cmc_flex off, amp, phase, cmc_abd off, amp, phase, mcp+ip off, amp); start (cx, cz, yaw0)",
+ "saved": "2026-12-02 01:23:39",
+ "roll": {
+  "x": [
+   1.1050469465120163,
+   1.8142344416198792,
+   0.27629021301911394,
+   -0.28344350501467597,
+   -0.2867509415389772,
+   -0.3730241491103557,
+   0.6868833717261927,
+   0.19541963285455802,
+   0.39092792136297677,
+   -0.2629646185080563
+  ],
+  "fitness": 8.153478212545139,
+  "fit_T": 5.0,
+  "pencil": {
+   "radius": 0.004,
+   "length": 0.12,
+   "mass": 0.006,
+   "friction": 1.0
+  },
+  "friction_range": [
+   0.5,
+   1.0
+  ],
+  "wrist": "palm up, not tilted",
+  "grip": "tripod family of grasps_left.yaml, placed at s=1.0, closed to s=x[0]",
+  "layout": "s_grip, stroke time, thumb dq (4), index (flex, abd), middle (flex, abd)",
+  "controller_feedback": "none (open loop)",
+  "note": "cem, held-only fitness, from the hand-written stroke. Rolls ~125-150 deg in the pinch, then the pencil squirts out (spins in flight, lands on ring/pinky). Not a genuine 360.",
+  "saved": "2026-12-02 01:48:29"
+ }
+}

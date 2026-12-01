@@ -1,0 +1,89 @@
+{
+ "variant": null,
+ "mpc": {
+  "horizon": 5,
+  "plan_dt": 0.1,
+  "samples": 24,
+  "sigma": [
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.08,
+   0.12,
+   0.12,
+   0.12
+  ],
+  "beta": 0.6,
+  "gamma": 3.0,
+  "gamma_normalized": true,
+  "rate_limit": 6.0,
+  "shift_fill": "last",
+  "workers": 2
+ },
+ "problem": {
+  "action": "syn8",
+  "action_note": "offsets added to the base posture: flexion synergy of index, middle, ring, pinky (mcp 1, pip 0.6, dip 0.36), common finger abduction, thumb cmc_flex, thumb cmc_abd, thumb mcp+ip",
+  "direction": -1,
+  "direction_note": "the pair angle atan2(dz, dx) of (ball2 - object) in the hand frame must DECREASE (same sense as the open-loop gait)",
+  "prior_scale": 0.5,
+  "prior_note": "joint targets vary around Q_BASE + 0.5 * (open-loop gait of baoding.py - Q_BASE)",
+  "margin": 0.008,
+  "center_hand": [
+   0.011,
+   -0.022,
+   -0.094
+  ],
+  "weights": {
+   "progress": 1.0,
+   "progress_cap_deg_s": 90.0,
+   "height": 2.0,
+   "height_free": 0.004,
+   "overlap": 1.0,
+   "d_min_mm": 30.0,
+   "apart": 1.0,
+   "d_max_mm": 45.0,
+   "center": 0.3,
+   "center_free_mm": 12.0,
+   "leave": 500.0,
+   "speed": 1.0
+  }
+ },
+ "mpc_seed": 0,
+ "kind": "eval",
+ "plant": {
+  "radius": 0.016,
+  "mass": 0.03,
+  "friction": 0.8
+ },
+ "T_requested": 20.0,
+ "T_simulated": 20.000000000002192,
+ "both_in_hand_until": 20.000000000002192,
+ "both_in_hand_whole_run": true,
+ "rotation_signed_deg": -151.11945733854387,
+ "rotation_deg": 151.11945733854387,
+ "max_one_direction_deg": 154.09967024948858,
+ "revolutions": 0.41977627038484405,
+ "angle_at_s_deg": {
+  "5": -93.53367913688103,
+  "10": -144.85559082227954,
+  "15": -151.4396240163588,
+  "20": -151.11945733854387
+ },
+ "max_height_above_rest_mm": 7.56871844794501,
+ "time_above_strict_height_s": 0.0,
+ "ball_planar_distance_mm_min_max": [
+  29.610295109899106,
+  46.27715173928262
+ ],
+ "peak_commanded_speed_rad_s": 6.000000000000005,
+ "peak_measured_speed_rad_s": 8.427206994397569,
+ "success_lenient": false,
+ "success_strict": false,
+ "stopped_early_ball_left": false,
+ "rest_height_measured_mm": [
+  -0.052595364711936765,
+  -0.866225620871141
+ ],
+ "wall_s": 346.2052543750033
+}

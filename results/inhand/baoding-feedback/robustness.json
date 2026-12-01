@@ -1,0 +1,689 @@
+{
+ "note": "mismatch: start +-3 mm, plant balls friction_rules=True with friction 0.5-1.0 on every contact (ball-hand and ball-ball) and mass 30 g +-20 %; start: start +-3 mm only, plant nominal (ball-hand 1.0, ball-ball 0.8, 30 g). The planner always uses the nominal model.",
+ "mismatch": {
+  "n": 10,
+  "strict": 0,
+  "lenient": 0,
+  "in_hand_whole_run": 4,
+  "runs": [
+   {
+    "perturb_seed": 1,
+    "plant": {
+     "friction_all_ball_contacts": 0.9138512969102208,
+     "mass": 0.02891038963642993,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      0.07092974820154017,
+      -2.702782177955612,
+      -2.1350423236821974
+     ],
+     [
+      2.6918966828234634,
+      -1.1290112879370873,
+      -0.46004130616454597
+     ]
+    ],
+    "both_in_hand_until": 5.770000000000461,
+    "rotation_signed_deg": -119.12583577088105,
+    "max_height_above_rest_mm": 6.090093373680112,
+    "angle_at_s_deg": {
+     "5": -100.17287784859434,
+     "10": null,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.788303393067695,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 2,
+    "plant": {
+     "friction_all_ball_contacts": 0.5939505366833018,
+     "mass": 0.024661759527996818,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      -1.4303271945041018,
+      -1.2090531395152602,
+      1.8853544435656822
+     ],
+     [
+      -2.4485043471894183,
+      -0.6006031557939241,
+      1.3713631608707677
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -332.1507519088495,
+    "max_height_above_rest_mm": 9.466088738391623,
+    "angle_at_s_deg": {
+     "5": -119.44970342045713,
+     "10": -329.9839768084585,
+     "15": -333.42001693621927,
+     "20": -332.1507519088495
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 6.260683458081162,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 3,
+    "plant": {
+     "friction_all_ball_contacts": 0.739525649070417,
+     "mass": 0.025916866975644944,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      -2.486104997138254,
+      -1.579136960423402,
+      1.8076467912383816
+     ],
+     [
+      0.49297221638620664,
+      -2.4352281465576047,
+      -0.4012383585811573
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -150.4167036105509,
+    "max_height_above_rest_mm": 10.838385341710117,
+    "angle_at_s_deg": {
+     "5": -142.85456044624388,
+     "10": -151.49897109426072,
+     "15": -154.69063256668906,
+     "20": -150.4167036105509
+    },
+    "peak_commanded_speed_rad_s": 5.098720902297149,
+    "peak_measured_speed_rad_s": 4.912128415724243,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 4,
+    "plant": {
+     "friction_all_ball_contacts": 0.9009506034929036,
+     "mass": 0.02609433379372834,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      2.658336633434206,
+      -0.06796531688616977,
+      2.8574622342462246
+     ],
+     [
+      -2.514983856626387,
+      -0.6441349919701777,
+      -0.7410804937363646
+     ]
+    ],
+    "both_in_hand_until": 11.169999999998916,
+    "rotation_signed_deg": -138.56885202035147,
+    "max_height_above_rest_mm": 7.442754101716336,
+    "angle_at_s_deg": {
+     "5": -153.06872629212987,
+     "10": -142.11571688324602,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 5.498832399215081,
+    "peak_measured_speed_rad_s": 5.794552096704766,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 5,
+    "plant": {
+     "friction_all_ball_contacts": 0.7042366027099993,
+     "mass": 0.02454330232682934,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      1.8300175424722813,
+      -1.847644738418962,
+      0.09195336625285191
+     ],
+     [
+      -1.2851917194711504,
+      -2.6764157857100614,
+      -0.6997867152868905
+     ]
+    ],
+    "both_in_hand_until": 7.240000000000952,
+    "rotation_signed_deg": -110.31641751726315,
+    "max_height_above_rest_mm": 3.9049118732853683,
+    "angle_at_s_deg": {
+     "5": -85.57330721077292,
+     "10": null,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 6.276389327394178,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 6,
+    "plant": {
+     "friction_all_ball_contacts": 0.8371619652522468,
+     "mass": 0.0279595614646255,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      0.22898610883165899,
+      -0.9403747811199694,
+      -0.7855965612277305
+     ],
+     [
+      -0.7530194064727059,
+      -2.9246699411187995,
+      0.7965376356428764
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -138.85104944354637,
+    "max_height_above_rest_mm": 7.963909784937558,
+    "angle_at_s_deg": {
+     "5": -133.74018940936358,
+     "10": -132.02527315547857,
+     "15": -139.35240532582228,
+     "20": -138.85104944354637
+    },
+    "peak_commanded_speed_rad_s": 5.802166524845087,
+    "peak_measured_speed_rad_s": 7.430465092276117,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 7,
+    "plant": {
+     "friction_all_ball_contacts": 0.5026326522827873,
+     "mass": 0.033854741020593195,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      0.7505727996280019,
+      -2.383282805817453,
+      1.654114141471161
+     ],
+     [
+      -1.6487568600564488,
+      -1.1990022905326474,
+      2.241320672377572
+     ]
+    ],
+    "both_in_hand_until": 5.630000000000415,
+    "rotation_signed_deg": -132.04087094553816,
+    "max_height_above_rest_mm": 9.440733796374703,
+    "angle_at_s_deg": {
+     "5": -78.92059281791711,
+     "10": null,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 5.525112799625798,
+    "peak_measured_speed_rad_s": 5.501572941859423,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 8,
+    "plant": {
+     "friction_all_ball_contacts": 0.7189409365613995,
+     "mass": 0.028472986837072237,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      -1.0381663403666355,
+      -2.923661060027553,
+      -1.0877349690868996
+     ],
+     [
+      1.7312936149201739,
+      -2.219379070177297,
+      -0.6534911607648363
+     ]
+    ],
+    "both_in_hand_until": 5.370000000000328,
+    "rotation_signed_deg": -114.08238131705735,
+    "max_height_above_rest_mm": 3.4608152715026597,
+    "angle_at_s_deg": {
+     "5": -96.07450523694791,
+     "10": null,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 5.943846801909891,
+    "peak_measured_speed_rad_s": 4.4316177563333445,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 9,
+    "plant": {
+     "friction_all_ball_contacts": 0.9301968245914423,
+     "mass": 0.035018851548585146,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      2.221495223820508,
+      -1.2790967454746678,
+      0.618888900309371
+     ],
+     [
+      1.665204497521073,
+      -1.2964477776213919,
+      2.492280722943045
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -271.52970890354493,
+    "max_height_above_rest_mm": 9.574527731718012,
+    "angle_at_s_deg": {
+     "5": -208.93573770454813,
+     "10": -241.50493988910236,
+     "15": -259.3615007037795,
+     "20": -271.52970890354493
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 6.776496304571977,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 10,
+    "plant": {
+     "friction_all_ball_contacts": 0.8445182398905655,
+     "mass": 0.03410097269174735,
+     "friction_rules": true
+    },
+    "offsets_mm": [
+     [
+      2.7360102577738523,
+      -1.7539091395251187,
+      1.970669311647184
+     ],
+     [
+      -2.1043072615078784,
+      -0.07682769861938914,
+      -2.1844823758769603
+     ]
+    ],
+    "both_in_hand_until": 11.259999999998866,
+    "rotation_signed_deg": -144.8217622344444,
+    "max_height_above_rest_mm": 5.393521560302178,
+    "angle_at_s_deg": {
+     "5": -120.38575581948388,
+     "10": -148.59298039429757,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.513920771823632,
+    "success_lenient": false,
+    "success_strict": false
+   }
+  ]
+ },
+ "start": {
+  "n": 10,
+  "strict": 0,
+  "lenient": 0,
+  "in_hand_whole_run": 5,
+  "runs": [
+   {
+    "perturb_seed": 1,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      0.07092974820154017,
+      -2.702782177955612,
+      -2.1350423236821974
+     ],
+     [
+      2.6918966828234634,
+      -1.1290112879370873,
+      -0.46004130616454597
+     ]
+    ],
+    "both_in_hand_until": 14.96999999999681,
+    "rotation_signed_deg": -138.78010521969998,
+    "max_height_above_rest_mm": 3.1835989576626256,
+    "angle_at_s_deg": {
+     "5": -126.07530839441301,
+     "10": -147.24481963048265,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 5.664249519904269,
+    "peak_measured_speed_rad_s": 5.9968064160563035,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 2,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      -1.4303271945041018,
+      -1.2090531395152602,
+      1.8853544435656822
+     ],
+     [
+      -2.4485043471894183,
+      -0.6006031557939241,
+      1.3713631608707677
+     ]
+    ],
+    "both_in_hand_until": 16.989999999998513,
+    "rotation_signed_deg": -126.03270461814944,
+    "max_height_above_rest_mm": 7.7541311125025185,
+    "angle_at_s_deg": {
+     "5": -85.99293692507766,
+     "10": -95.61216247515065,
+     "15": -112.38600447873338,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 4.840695620943719,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 3,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      -2.486104997138254,
+      -1.579136960423402,
+      1.8076467912383816
+     ],
+     [
+      0.49297221638620664,
+      -2.4352281465576047,
+      -0.4012383585811573
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -156.91391979449,
+    "max_height_above_rest_mm": 7.777072909820472,
+    "angle_at_s_deg": {
+     "5": -123.74738478353251,
+     "10": -154.05264258525412,
+     "15": -155.2131322862837,
+     "20": -156.91391979449
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000011,
+    "peak_measured_speed_rad_s": 6.266486458090609,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 4,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      2.658336633434206,
+      -0.06796531688616977,
+      2.8574622342462246
+     ],
+     [
+      -2.514983856626387,
+      -0.6441349919701777,
+      -0.7410804937363646
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -238.07554529005316,
+    "max_height_above_rest_mm": 9.617833205130266,
+    "angle_at_s_deg": {
+     "5": -111.58473165384126,
+     "10": -221.30691764057414,
+     "15": -226.18847749353822,
+     "20": -238.07554529005316
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 6.368453446176248,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 5,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      1.8300175424722813,
+      -1.847644738418962,
+      0.09195336625285191
+     ],
+     [
+      -1.2851917194711504,
+      -2.6764157857100614,
+      -0.6997867152868905
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -150.82139127370652,
+    "max_height_above_rest_mm": 6.236401498481543,
+    "angle_at_s_deg": {
+     "5": -106.18486040033554,
+     "10": -149.76331987026236,
+     "15": -150.95772335558763,
+     "20": -150.82139127370652
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.218146139810398,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 6,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      0.22898610883165899,
+      -0.9403747811199694,
+      -0.7855965612277305
+     ],
+     [
+      -0.7530194064727059,
+      -2.9246699411187995,
+      0.7965376356428764
+     ]
+    ],
+    "both_in_hand_until": 18.620000000000505,
+    "rotation_signed_deg": -146.4095176023645,
+    "max_height_above_rest_mm": 6.502272861767098,
+    "angle_at_s_deg": {
+     "5": -103.18702290742058,
+     "10": -148.58412300301777,
+     "15": -150.1074863511299,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.635622679897984,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 7,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      0.7505727996280019,
+      -2.383282805817453,
+      1.654114141471161
+     ],
+     [
+      -1.6487568600564488,
+      -1.1990022905326474,
+      2.241320672377572
+     ]
+    ],
+    "both_in_hand_until": 19.13000000000113,
+    "rotation_signed_deg": -92.4598446156002,
+    "max_height_above_rest_mm": 4.180994284187178,
+    "angle_at_s_deg": {
+     "5": -65.7033196912453,
+     "10": -81.05238418003252,
+     "15": -97.96069918594492,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.636991759130782,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 8,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      -1.0381663403666355,
+      -2.923661060027553,
+      -1.0877349690868996
+     ],
+     [
+      1.7312936149201739,
+      -2.219379070177297,
+      -0.6534911607648363
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -153.4670821081652,
+    "max_height_above_rest_mm": 6.670663846928378,
+    "angle_at_s_deg": {
+     "5": -84.65747625140074,
+     "10": -151.9001914763964,
+     "15": -152.58449593863264,
+     "20": -153.4670821081652
+    },
+    "peak_commanded_speed_rad_s": 6.000000000000005,
+    "peak_measured_speed_rad_s": 5.69769355292486,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 9,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      2.221495223820508,
+      -1.2790967454746678,
+      0.618888900309371
+     ],
+     [
+      1.665204497521073,
+      -1.2964477776213919,
+      2.492280722943045
+     ]
+    ],
+    "both_in_hand_until": 20.000000000002192,
+    "rotation_signed_deg": -338.8207211554613,
+    "max_height_above_rest_mm": 6.40021656867771,
+    "angle_at_s_deg": {
+     "5": -255.8517270525848,
+     "10": -274.3870392495908,
+     "15": -288.5819944285788,
+     "20": -338.8207211554613
+    },
+    "peak_commanded_speed_rad_s": 5.6046966682832595,
+    "peak_measured_speed_rad_s": 5.609905021349315,
+    "success_lenient": false,
+    "success_strict": false
+   },
+   {
+    "perturb_seed": 10,
+    "plant": {
+     "ball_hand_friction": 1.0,
+     "ball_ball_friction": 0.8,
+     "mass": 0.03,
+     "friction_rules": false
+    },
+    "offsets_mm": [
+     [
+      2.7360102577738523,
+      -1.7539091395251187,
+      1.970669311647184
+     ],
+     [
+      -2.1043072615078784,
+      -0.07682769861938914,
+      -2.1844823758769603
+     ]
+    ],
+    "both_in_hand_until": 8.06000000000064,
+    "rotation_signed_deg": -218.95128282217613,
+    "max_height_above_rest_mm": 10.514472491049226,
+    "angle_at_s_deg": {
+     "5": -122.71277307472613,
+     "10": null,
+     "15": null,
+     "20": null
+    },
+    "peak_commanded_speed_rad_s": 4.957778430712745,
+    "peak_measured_speed_rad_s": 5.320956109507047,
+    "success_lenient": false,
+    "success_strict": false
+   }
+  ]
+ }
+}

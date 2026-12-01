@@ -1,0 +1,228 @@
+{
+ "success": true,
+ "phase": "DONE",
+ "sub": "",
+ "safe_reason": null,
+ "t_end": 18.88000000000009,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.08,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   0.12,
+   "P2_PLAN -> P3_REACH"
+  ],
+  [
+   1.12,
+   "P3_REACH -> P4_GRASP"
+  ],
+  [
+   4.72,
+   "P4_GRASP -> RECOVER/R0 (timeout)"
+  ],
+  [
+   4.72,
+   "RECOVER/R0 -> RECOVER/R3"
+  ],
+  [
+   5.48,
+   "RECOVER/R3 -> P1_PERCEIVE"
+  ],
+  [
+   5.52,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   5.56,
+   "P2_PLAN -> P3_REACH"
+  ],
+  [
+   6.76,
+   "P3_REACH -> P4_GRASP"
+  ],
+  [
+   8.68,
+   "P4_GRASP -> P5_SECURE/P5a"
+  ],
+  [
+   9.36,
+   "P5_SECURE/P5a -> P5_SECURE/P5b"
+  ],
+  [
+   9.96,
+   "P5_SECURE/P5b -> P5_SECURE/P5c"
+  ],
+  [
+   10.28,
+   "P5_SECURE/P5c -> P6_LIFT"
+  ],
+  [
+   11.28,
+   "P6_LIFT -> P7_CARRY"
+  ],
+  [
+   12.84,
+   "P7_CARRY -> P8_PLACE"
+  ],
+  [
+   16.64,
+   "P8_PLACE -> P9_RELEASE"
+  ],
+  [
+   18.04,
+   "P9_RELEASE -> P10_RETREAT"
+  ],
+  [
+   18.84,
+   "P10_RETREAT -> DONE"
+  ]
+ ],
+ "events": [
+  [
+   8.326,
+   "CONTACT_ONSET",
+   0
+  ],
+  [
+   8.356,
+   "CONTACT_ONSET",
+   1
+  ],
+  [
+   8.362,
+   "CONTACT_ONSET",
+   2
+  ],
+  [
+   8.448,
+   "CONTACT_CONFIRMED",
+   0
+  ],
+  [
+   8.478,
+   "CONTACT_CONFIRMED",
+   1
+  ],
+  [
+   8.484,
+   "CONTACT_CONFIRMED",
+   2
+  ],
+  [
+   16.428,
+   "SUPPORT_CONTACT",
+   null
+  ],
+  [
+   17.514,
+   "RELEASED",
+   1
+  ],
+  [
+   17.736,
+   "RELEASED",
+   2
+  ],
+  [
+   18.024,
+   "RELEASED",
+   0
+  ]
+ ],
+ "metrics": {
+  "placed": true,
+  "object_final": [
+   0.1921,
+   0.0913,
+   0.4224
+  ],
+  "peak_contact": 2.731,
+  "peak_support": 2.513,
+  "touching_at_release": true,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": 0.0014,
+  "P4_GRASP_s": 5.52,
+  "P4_GRASP_f_mean": [
+   0.102,
+   0.045,
+   0.045,
+   0.0,
+   0.0
+  ],
+  "P4_GRASP_f_max": [
+   1.722,
+   0.832,
+   0.768,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_s": 1.6,
+  "P5_SECURE_f_mean": [
+   2.025,
+   0.991,
+   0.945,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_f_max": [
+   2.435,
+   1.121,
+   1.101,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_s": 1.0,
+  "P6_LIFT_f_mean": [
+   1.826,
+   0.969,
+   0.861,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_f_max": [
+   1.927,
+   1.006,
+   0.894,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_s": 1.56,
+  "P7_CARRY_f_mean": [
+   1.82,
+   0.971,
+   0.841,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_f_max": [
+   1.883,
+   1.04,
+   1.19,
+   0.0,
+   0.0
+  ],
+  "P8_PLACE_s": 3.8,
+  "P8_PLACE_f_mean": [
+   1.763,
+   0.941,
+   0.849,
+   0.0,
+   0.0
+  ],
+  "P8_PLACE_f_max": [
+   1.863,
+   1.008,
+   1.136,
+   0.0,
+   0.0
+  ],
+  "carry_slip_mm": 2.73,
+  "peak_force_any": 2.435
+ }
+}
