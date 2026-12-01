@@ -133,37 +133,78 @@ These tasks are outside the grasp–carry–place design; finger motions were se
 
 ## Videos
 
-| Video | What it shows | Timeline |
-|---|---|---|
-| [pick-place-box.mp4](media/videos/pick-place-box.mp4) | Box 45 mm, firm class: pick, carry, put down | [png](docs/figures/timelines/pick-place-box.png) |
-| [pick-place-cylinder.mp4](media/videos/pick-place-cylinder.mp4) | Cylinder Ø45 mm, firm class | [png](docs/figures/timelines/pick-place-cylinder.png) |
-| [pick-place-sphere.mp4](media/videos/pick-place-sphere.mp4) | Ball Ø55 mm, gentle class | [png](docs/figures/timelines/pick-place-sphere.png) |
-| [scenario-nominal.mp4](media/videos/scenario-nominal.mp4) | Fault scenarios: normal run | [png](docs/figures/timelines/scenario-nominal.png) |
-| [scenario-empty-grasp.mp4](media/videos/scenario-empty-grasp.mp4) | Object taken out of reach before the grasp: closes on nothing, one recovery, stops | [png](docs/figures/timelines/scenario-empty-grasp.png) |
-| [scenario-moved-before-grasp.mp4](media/videos/scenario-moved-before-grasp.mp4) | Object moved on the table before the grasp: looks again and picks it there | [png](docs/figures/timelines/scenario-moved-before-grasp.png) |
-| [scenario-heavy.mp4](media/videos/scenario-heavy.mp4) | 0.8 kg box: raises the force from the measured weight, puts it down, does not carry it | [png](docs/figures/timelines/scenario-heavy.png) |
-| [scenario-lost-in-carry.mp4](media/videos/scenario-lost-in-carry.mp4) | Object taken from the hand during the carry: notices, releases, picks it again | [png](docs/figures/timelines/scenario-lost-in-carry.png) |
-| [scenario-thermal-in-carry.mp4](media/videos/scenario-thermal-in-carry.mp4) | Joint at 86 °C during the carry: puts the object down, releases, stops | [png](docs/figures/timelines/scenario-thermal-in-carry.png) |
-| [scenario-hot-before-grasp.mp4](media/videos/scenario-hot-before-grasp.mp4) | 81 °C before the grasp: does not grasp | [png](docs/figures/timelines/scenario-hot-before-grasp.png) |
-| [scenario-policy-dies.mp4](media/videos/scenario-policy-dies.mp4) | The approach commander stops sending: targets frozen after 80 ms, safe stop after 300 ms | [png](docs/figures/timelines/scenario-policy-dies.png) |
-| [scenario-no-support.mp4](media/videos/scenario-no-support.mp4) | Place spot off the table: support not felt, holds the object and calls the operator | [png](docs/figures/timelines/scenario-no-support.png) |
-| [scenario-device-fault.mp4](media/videos/scenario-device-fault.mp4) | Device fault during the carry: emergency stop (motors off, the object falls) | [png](docs/figures/timelines/scenario-device-fault.png) |
-| [scenario-bad-perception.mp4](media/videos/scenario-bad-perception.mp4) | Camera captures fail repeatedly: stops without moving | [png](docs/figures/timelines/scenario-bad-perception.png) |
-| [grasp-egg.mp4](media/videos/grasp-egg.mp4) | Egg, gentle class, friction 0.7 | [png](docs/figures/timelines/grasp-egg.png) |
-| [grasp-bulb.mp4](media/videos/grasp-bulb.mp4) | Light bulb, gentle class, friction 0.7 | [png](docs/figures/timelines/grasp-bulb.png) |
-| [grasp-strawberry.mp4](media/videos/grasp-strawberry.mp4) | Strawberry, gentle class, friction 0.7 | [png](docs/figures/timelines/grasp-strawberry.png) |
-| [grasp-grape.mp4](media/videos/grasp-grape.mp4) | Grape, gentle class, friction 1.0 (dropped once during the carry, picked again) | [png](docs/figures/timelines/grasp-grape.png) |
-| [grasp-chopstick-round.mp4](media/videos/grasp-chopstick-round.mp4) | Round chopstick (Ø6 mm) on two rests, put on two other rests | [png](docs/figures/timelines/grasp-chopstick-round.png) |
-| [grasp-chopstick-square.mp4](media/videos/grasp-chopstick-square.mp4) | Square chopstick (7 mm) on rests | [png](docs/figures/timelines/grasp-chopstick-square.png) |
-| [coin-flip.mp4](media/videos/coin-flip.mp4) | Coin flip with the thumb: rises 83 mm and turns over twice (slow motion) |  |
-| [coin-flip-speed-limited.mp4](media/videos/coin-flip-speed-limited.mp4) | A motion searched with the thumb limited to 15 rad/s: rises 86 mm, turns over 2 times |  |
-| [coin-flick-first-search.mp4](media/videos/coin-flick-first-search.mp4) | First search result: rises 239 mm but never turns over (spins and wobbles) |  |
-| [coin-flick-first-search-limited.mp4](media/videos/coin-flick-first-search-limited.mp4) | The first search method again, with the thumb limited to 15 rad/s (a separately found motion) |  |
-| [baoding-open-loop.mp4](media/videos/baoding-open-loop.mp4) | Two balls, open-loop motion: 499° from one exact start (balls tossed) |  |
-| [baoding-open-loop-alternative.mp4](media/videos/baoding-open-loop-alternative.mp4) | Two balls, an alternative open-loop motion: 301° from the exact start; 1 of 10 shifted starts made more than a full turn with both balls kept (732°) |  |
-| [baoding-feedback-mpc.mp4](media/videos/baoding-feedback-mpc.mp4) | Two balls, feedback control: rolls without tossing, stalls near 150° |  |
-| [pencil-palm-spin.mp4](media/videos/pencil-palm-spin.mp4) | Pencil on the palm: turns 36° and stops |  |
-| [pencil-roll.mp4](media/videos/pencil-roll.mp4) | Pencil rolled between thumb and fingers: about 140°, then ejected |  |
+Each preview plays right here in the page; click one to open the full video (MP4, 960×720).
+
+**Pick up, carry and put down**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/pick-place-box.mp4"><img src="media/previews/pick-place-box.gif" width="100%" alt="pick-place-box"></a><br><sub>Box 45 mm, firm class: pick, carry, put down<br><a href="media/videos/pick-place-box.mp4">pick-place-box.mp4</a> · <a href="docs/figures/timelines/pick-place-box.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pick-place-cylinder.mp4"><img src="media/previews/pick-place-cylinder.gif" width="100%" alt="pick-place-cylinder"></a><br><sub>Cylinder Ø45 mm, firm class<br><a href="media/videos/pick-place-cylinder.mp4">pick-place-cylinder.mp4</a> · <a href="docs/figures/timelines/pick-place-cylinder.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pick-place-sphere.mp4"><img src="media/previews/pick-place-sphere.gif" width="100%" alt="pick-place-sphere"></a><br><sub>Ball Ø55 mm, gentle class<br><a href="media/videos/pick-place-sphere.mp4">pick-place-sphere.mp4</a> · <a href="docs/figures/timelines/pick-place-sphere.png">timeline</a></sub></td>
+</tr>
+</table>
+
+**Fault scenarios**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-nominal.mp4"><img src="media/previews/scenario-nominal.gif" width="100%" alt="scenario-nominal"></a><br><sub>Fault scenarios: normal run<br><a href="media/videos/scenario-nominal.mp4">scenario-nominal.mp4</a> · <a href="docs/figures/timelines/scenario-nominal.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-empty-grasp.mp4"><img src="media/previews/scenario-empty-grasp.gif" width="100%" alt="scenario-empty-grasp"></a><br><sub>Object taken out of reach before the grasp: closes on nothing, one recovery, stops<br><a href="media/videos/scenario-empty-grasp.mp4">scenario-empty-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-empty-grasp.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-moved-before-grasp.mp4"><img src="media/previews/scenario-moved-before-grasp.gif" width="100%" alt="scenario-moved-before-grasp"></a><br><sub>Object moved on the table before the grasp: looks again and picks it there<br><a href="media/videos/scenario-moved-before-grasp.mp4">scenario-moved-before-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-moved-before-grasp.png">timeline</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-heavy.mp4"><img src="media/previews/scenario-heavy.gif" width="100%" alt="scenario-heavy"></a><br><sub>0.8 kg box: raises the force from the measured weight, puts it down, does not carry it<br><a href="media/videos/scenario-heavy.mp4">scenario-heavy.mp4</a> · <a href="docs/figures/timelines/scenario-heavy.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-lost-in-carry.mp4"><img src="media/previews/scenario-lost-in-carry.gif" width="100%" alt="scenario-lost-in-carry"></a><br><sub>Object taken from the hand during the carry: notices, releases, picks it again<br><a href="media/videos/scenario-lost-in-carry.mp4">scenario-lost-in-carry.mp4</a> · <a href="docs/figures/timelines/scenario-lost-in-carry.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-thermal-in-carry.mp4"><img src="media/previews/scenario-thermal-in-carry.gif" width="100%" alt="scenario-thermal-in-carry"></a><br><sub>Joint at 86 °C during the carry: puts the object down, releases, stops<br><a href="media/videos/scenario-thermal-in-carry.mp4">scenario-thermal-in-carry.mp4</a> · <a href="docs/figures/timelines/scenario-thermal-in-carry.png">timeline</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-hot-before-grasp.mp4"><img src="media/previews/scenario-hot-before-grasp.gif" width="100%" alt="scenario-hot-before-grasp"></a><br><sub>81 °C before the grasp: does not grasp<br><a href="media/videos/scenario-hot-before-grasp.mp4">scenario-hot-before-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-hot-before-grasp.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-policy-dies.mp4"><img src="media/previews/scenario-policy-dies.gif" width="100%" alt="scenario-policy-dies"></a><br><sub>The approach commander stops sending: targets frozen after 80 ms, safe stop after 300 ms<br><a href="media/videos/scenario-policy-dies.mp4">scenario-policy-dies.mp4</a> · <a href="docs/figures/timelines/scenario-policy-dies.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-no-support.mp4"><img src="media/previews/scenario-no-support.gif" width="100%" alt="scenario-no-support"></a><br><sub>Place spot off the table: support not felt, holds the object and calls the operator<br><a href="media/videos/scenario-no-support.mp4">scenario-no-support.mp4</a> · <a href="docs/figures/timelines/scenario-no-support.png">timeline</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-device-fault.mp4"><img src="media/previews/scenario-device-fault.gif" width="100%" alt="scenario-device-fault"></a><br><sub>Device fault during the carry: emergency stop (motors off, the object falls)<br><a href="media/videos/scenario-device-fault.mp4">scenario-device-fault.mp4</a> · <a href="docs/figures/timelines/scenario-device-fault.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-bad-perception.mp4"><img src="media/previews/scenario-bad-perception.gif" width="100%" alt="scenario-bad-perception"></a><br><sub>Camera captures fail repeatedly: stops without moving<br><a href="media/videos/scenario-bad-perception.mp4">scenario-bad-perception.mp4</a> · <a href="docs/figures/timelines/scenario-bad-perception.png">timeline</a></sub></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+**Fragile and small objects**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/grasp-egg.mp4"><img src="media/previews/grasp-egg.gif" width="100%" alt="grasp-egg"></a><br><sub>Egg, gentle class, friction 0.7<br><a href="media/videos/grasp-egg.mp4">grasp-egg.mp4</a> · <a href="docs/figures/timelines/grasp-egg.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-bulb.mp4"><img src="media/previews/grasp-bulb.gif" width="100%" alt="grasp-bulb"></a><br><sub>Light bulb, gentle class, friction 0.7<br><a href="media/videos/grasp-bulb.mp4">grasp-bulb.mp4</a> · <a href="docs/figures/timelines/grasp-bulb.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-strawberry.mp4"><img src="media/previews/grasp-strawberry.gif" width="100%" alt="grasp-strawberry"></a><br><sub>Strawberry, gentle class, friction 0.7<br><a href="media/videos/grasp-strawberry.mp4">grasp-strawberry.mp4</a> · <a href="docs/figures/timelines/grasp-strawberry.png">timeline</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/grasp-grape.mp4"><img src="media/previews/grasp-grape.gif" width="100%" alt="grasp-grape"></a><br><sub>Grape, gentle class, friction 1.0 (dropped once during the carry, picked again)<br><a href="media/videos/grasp-grape.mp4">grasp-grape.mp4</a> · <a href="docs/figures/timelines/grasp-grape.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-chopstick-round.mp4"><img src="media/previews/grasp-chopstick-round.gif" width="100%" alt="grasp-chopstick-round"></a><br><sub>Round chopstick (Ø6 mm) on two rests, put on two other rests<br><a href="media/videos/grasp-chopstick-round.mp4">grasp-chopstick-round.mp4</a> · <a href="docs/figures/timelines/grasp-chopstick-round.png">timeline</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-chopstick-square.mp4"><img src="media/previews/grasp-chopstick-square.gif" width="100%" alt="grasp-chopstick-square"></a><br><sub>Square chopstick (7 mm) on rests<br><a href="media/videos/grasp-chopstick-square.mp4">grasp-chopstick-square.mp4</a> · <a href="docs/figures/timelines/grasp-chopstick-square.png">timeline</a></sub></td>
+</tr>
+</table>
+
+**In-hand manipulation (palm up)**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/coin-flip.mp4"><img src="media/previews/coin-flip.gif" width="100%" alt="coin-flip"></a><br><sub>Coin flip with the thumb: rises 83 mm and turns over twice (slow motion)<br><a href="media/videos/coin-flip.mp4">coin-flip.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/coin-flip-speed-limited.mp4"><img src="media/previews/coin-flip-speed-limited.gif" width="100%" alt="coin-flip-speed-limited"></a><br><sub>A motion searched with the thumb limited to 15 rad/s: rises 86 mm, turns over 2 times<br><a href="media/videos/coin-flip-speed-limited.mp4">coin-flip-speed-limited.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/coin-flick-first-search.mp4"><img src="media/previews/coin-flick-first-search.gif" width="100%" alt="coin-flick-first-search"></a><br><sub>First search result: rises 239 mm but never turns over (spins and wobbles)<br><a href="media/videos/coin-flick-first-search.mp4">coin-flick-first-search.mp4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/coin-flick-first-search-limited.mp4"><img src="media/previews/coin-flick-first-search-limited.gif" width="100%" alt="coin-flick-first-search-limited"></a><br><sub>The first search method again, with the thumb limited to 15 rad/s (a separately found motion)<br><a href="media/videos/coin-flick-first-search-limited.mp4">coin-flick-first-search-limited.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/baoding-open-loop.mp4"><img src="media/previews/baoding-open-loop.gif" width="100%" alt="baoding-open-loop"></a><br><sub>Two balls, open-loop motion: 499° from one exact start (balls tossed)<br><a href="media/videos/baoding-open-loop.mp4">baoding-open-loop.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/baoding-open-loop-alternative.mp4"><img src="media/previews/baoding-open-loop-alternative.gif" width="100%" alt="baoding-open-loop-alternative"></a><br><sub>Two balls, an alternative open-loop motion: 301° from the exact start; 1 of 10 shifted starts made more than a full turn with both balls kept (732°)<br><a href="media/videos/baoding-open-loop-alternative.mp4">baoding-open-loop-alternative.mp4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/baoding-feedback-mpc.mp4"><img src="media/previews/baoding-feedback-mpc.gif" width="100%" alt="baoding-feedback-mpc"></a><br><sub>Two balls, feedback control: rolls without tossing, stalls near 150°<br><a href="media/videos/baoding-feedback-mpc.mp4">baoding-feedback-mpc.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pencil-palm-spin.mp4"><img src="media/previews/pencil-palm-spin.gif" width="100%" alt="pencil-palm-spin"></a><br><sub>Pencil on the palm: turns 36° and stops<br><a href="media/videos/pencil-palm-spin.mp4">pencil-palm-spin.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pencil-roll.mp4"><img src="media/previews/pencil-roll.gif" width="100%" alt="pencil-roll"></a><br><sub>Pencil rolled between thumb and fingers: about 140°, then ejected<br><a href="media/videos/pencil-roll.mp4">pencil-roll.mp4</a></sub></td>
+</tr>
+</table>
+
 
 The timeline of an episode shows its stages, each finger's state, the commanded and applied closing torques, the
 true contact forces on the object and the arm-load estimate over time; the episode's record is
@@ -289,10 +330,7 @@ Other sources:
 | Source | What we took from it | Where it is used |
 |---|---|---|
 | **Wuji Hand 2.2** [5] — manufacturer documentation and simulation model (reference hand) | joint-impedance (MIT-mode) command, control rates, torque caps, thermal limits; the MJCF model used as a stand-in for our hand | MuJoCo backend (`handctl/hal/sim_mujoco.py`), parameters (`handctl/params.py`) |
-| **MuJoCo** [6] — E. Todorov, T. Erez, Y. Tassa, *MuJoCo: A physics engine for model-based control*, IROS 2012 | physics simulation (version 4.0.1) | `handctl/hal/sim_mujoco.py` |
-| **Cross-entropy method** [7] — P.-T. de Boer, D. P. Kroese, S. Mannor, R. Y. Rubinstein, *A Tutorial on the Cross-Entropy Method*, Annals of Operations Research 134, 2005 | search of open-loop finger motions | `handctl/inhand/search.py` |
-| **MPPI** [8] — G. Williams et al., *Information Theoretic MPC for Model-Based Reinforcement Learning*, ICRA 2017; **PDDM** [9] — A. Nagabandi, K. Konolige, S. Levine, V. Kumar, *Deep Dynamics Models for Learning Dexterous Manipulation*, CoRL 2019 | sampling-based model-predictive control with time-correlated noise; the two-ball (Baoding) task | `handctl/inhand/mpc.py`, `handctl/inhand/baoding_mpc.py` |
-| Damage limits [10–12] — I. Křivánek, L. Máchal, L. Tunka, Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 2016 (egg rupture force); J. Simeonovová, J. Buchar, same journal 52(5), 2004; V. Rajendran S et al., arXiv:2207.12552, 2022 (strawberry gripping force) | reference values for the assumed damage limits | `handctl/tools/run_episode.py`, [extra tasks](docs/extra-tasks.md) §6 |
+| Damage limits [6, 7] — I. Křivánek, L. Máchal, L. Tunka, Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 2016 (egg rupture force); V. Rajendran S et al., arXiv:2207.12552, 2022 (strawberry gripping force) | reference values for the assumed damage limits | `handctl/tools/run_episode.py`, [extra tasks](docs/extra-tasks.md) §6 |
 
 **Designed here (in none of the sources):** the always-on force cap; the power class and the values of the force
 classes; the grasp-established check with a test lift; carrying with acceleration compensation; putting down only on
@@ -319,23 +357,11 @@ sources, [docs/references.md](docs/references.md) says so claim by claim.
 5. Wuji Technology. *wuji-description*: robot model description of the Wuji Hand (URDF, MJCF, USD), including the
    Wuji Hand 2.2 model used here. MIT License. [GitHub](https://github.com/wuji-technology/wuji-description) ·
    [documentation](https://docs.wuji.tech)
-6. E. Todorov, T. Erez, Y. Tassa. *MuJoCo: A physics engine for model-based control.* IEEE/RSJ IROS 2012,
-   pp. 5026–5033. [doi:10.1109/IROS.2012.6386109](https://doi.org/10.1109/IROS.2012.6386109) · software:
-   [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) (Apache License 2.0; version 4.0.1 used here)
-7. P.-T. de Boer, D. P. Kroese, S. Mannor, R. Y. Rubinstein. *A Tutorial on the Cross-Entropy Method.* Annals of
-   Operations Research 134(1), 19–67, 2005. [doi:10.1007/s10479-005-5724-z](https://doi.org/10.1007/s10479-005-5724-z)
-8. G. Williams et al. *Information Theoretic MPC for Model-Based Reinforcement Learning.* IEEE ICRA 2017.
-   [doi:10.1109/ICRA.2017.7989202](https://doi.org/10.1109/ICRA.2017.7989202)
-9. A. Nagabandi, K. Konolige, S. Levine, V. Kumar. *Deep Dynamics Models for Learning Dexterous Manipulation.*
-   CoRL 2019, PMLR 100:1101–1112. [arXiv:1909.11652](https://arxiv.org/abs/1909.11652)
-10. I. Křivánek, L. Máchal, L. Tunka. *The Effect of Hen Breeds on the Egg Response to the Non Destructive Impact.*
-    Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 1191–1198, 2016.
-    [doi:10.11118/actaun201664041191](https://doi.org/10.11118/actaun201664041191)
-11. J. Simeonovová, J. Buchar. *On the identification of the eggshell elastic properties under quasistatic
-    compression.* Acta Univ. Agric. Silvic. Mendelianae Brun. 52(5), 73–82, 2004.
-    [doi:10.11118/actaun200452050073](https://doi.org/10.11118/actaun200452050073)
-12. V. Rajendran S et al. *Peduncle Gripping and Cutting Force for Strawberry Harvesting Robotic End-effector
-    Design.* arXiv:2207.12552, 2022. [arXiv](https://arxiv.org/abs/2207.12552) (we use its citation of Dimeas et al., 2013,
+6. I. Křivánek, L. Máchal, L. Tunka. *The Effect of Hen Breeds on the Egg Response to the Non Destructive Impact.*
+   Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 1191–1198, 2016.
+   [doi:10.11118/actaun201664041191](https://doi.org/10.11118/actaun201664041191)
+7. V. Rajendran S et al. *Peduncle Gripping and Cutting Force for Strawberry Harvesting Robotic End-effector
+   Design.* arXiv:2207.12552, 2022. [arXiv](https://arxiv.org/abs/2207.12552) (we use its citation of Dimeas et al., 2013,
     for the force a strawberry takes without bruising)
 
 ### Attribution
@@ -345,7 +371,7 @@ sources, [docs/references.md](docs/references.md) says so claim by claim.
   model files are not included here.
 - The notes in [docs/notes/grit/](docs/notes/grit/) describe the GRIT code release [1] (MIT License, © 2026 juju0111):
   file names, configuration values and line references. No GRIT code is included in `handctl/`.
-- The simulation runs on MuJoCo [6] (Apache License 2.0).
+- The simulation runs on MuJoCo 4.0.1 (Apache License 2.0).
 - The license texts of [1] and [5] are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). All results, graphs,
   diagrams and videos were produced in this project.
 

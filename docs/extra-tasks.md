@@ -280,7 +280,7 @@ The "assumed damage limit" in the tables is not a measured strength of these obj
 
 | Object | Assumed value | Basis found |
 |---|---|---|
-| Egg | 20 N | Force at which a hen's egg broke when pressed between two plates at 0.167 mm per second: the mean of four breeds is 38.0–45.0 N in the transverse direction and 41.6–56.5 N in the longitudinal direction (Křivánek et al., 2016). Another paper gives about 49 N (Simeonovová and Buchar, 2004). The assumed value is half of the lowest mean. It is a value pressed with plates, not with fingertips |
+| Egg | 20 N | Force at which a hen's egg broke when pressed between two plates at 0.167 mm per second: the mean of four breeds is 38.0–45.0 N in the transverse direction and 41.6–56.5 N in the longitudinal direction (Křivánek et al., 2016). The assumed value is half of the lowest mean. It is a value pressed with plates, not with fingertips |
 | Strawberry | 5 N | "The force with which a strawberry body can be gripped without bruising is below 10 N" (Dimeas et al. 2013 as cited by Rajendran et al. 2022; we checked the citation. We did not see the original paper). The assumed value is half of that |
 | Grape | 5 N | We did not find a damage criterion in newtons. The same value as the strawberry was used arbitrarily |
 | Light bulb | 10 N | Not found. An arbitrary value |
@@ -289,7 +289,6 @@ The maximum force one fingertip applied in the gentle class is in the table of s
 
 Sources:
 - Křivánek, Máchal, Tunka (2016), "The effect of hen breeds on the egg response to the non destructive impact", Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 1191–1198. https://acta.mendelu.cz/pdfs/acu/2016/04/11.pdf
-- Simeonovová, Buchar (2004), quasi-static compression of eggshells, same journal 52(5), 73–82. https://acta.mendelu.cz/pdfs/acu/2004/05/07.pdf
 - Rajendran S, Parsa, Parsons, Ghalamzan Esfahani (2022), "Peduncle Gripping and Cutting Force for Strawberry Harvesting Robotic End-effector Design", arXiv:2207.12552. https://arxiv.org/abs/2207.12552
 
 ## 7. Independent reviews

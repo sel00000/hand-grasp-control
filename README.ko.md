@@ -112,37 +112,78 @@
 
 ## 영상
 
-| 영상 | 내용 | 진행 그래프 |
-|---|---|---|
-| [pick-place-box.mp4](media/videos/pick-place-box.mp4) | 상자 45 mm, 보통 힘 등급: 집어 옮겨 내려놓기 | [png](docs/figures/timelines/pick-place-box.png) |
-| [pick-place-cylinder.mp4](media/videos/pick-place-cylinder.mp4) | 원통 지름 45 mm, 보통 힘 등급 | [png](docs/figures/timelines/pick-place-cylinder.png) |
-| [pick-place-sphere.mp4](media/videos/pick-place-sphere.mp4) | 공 지름 55 mm, 약한 힘 등급 | [png](docs/figures/timelines/pick-place-sphere.png) |
-| [scenario-nominal.mp4](media/videos/scenario-nominal.mp4) | 고장 상황: 정상 실행 | [png](docs/figures/timelines/scenario-nominal.png) |
-| [scenario-empty-grasp.mp4](media/videos/scenario-empty-grasp.mp4) | 쥐기 직전에 물체를 치움: 빈손으로 닫음, 복구 1회, 정지 | [png](docs/figures/timelines/scenario-empty-grasp.png) |
-| [scenario-moved-before-grasp.mp4](media/videos/scenario-moved-before-grasp.mp4) | 쥐기 직전에 물체를 옮김: 다시 보고 옮겨진 자리에서 집음 | [png](docs/figures/timelines/scenario-moved-before-grasp.png) |
-| [scenario-heavy.mp4](media/videos/scenario-heavy.mp4) | 0.8 kg 상자: 잰 무게로 힘을 올려 봄, 내려놓고 옮기지 않음 | [png](docs/figures/timelines/scenario-heavy.png) |
-| [scenario-lost-in-carry.mp4](media/videos/scenario-lost-in-carry.mp4) | 옮기는 중에 물체가 빠짐: 알아채고 손을 풀고 다시 집음 | [png](docs/figures/timelines/scenario-lost-in-carry.png) |
-| [scenario-thermal-in-carry.mp4](media/videos/scenario-thermal-in-carry.mp4) | 옮기는 중 관절 86 °C: 내려놓고 손을 풀고 정지 | [png](docs/figures/timelines/scenario-thermal-in-carry.png) |
-| [scenario-hot-before-grasp.mp4](media/videos/scenario-hot-before-grasp.mp4) | 쥐기 전 81 °C: 쥐지 않고 정지 | [png](docs/figures/timelines/scenario-hot-before-grasp.png) |
-| [scenario-policy-dies.mp4](media/videos/scenario-policy-dies.mp4) | 다가가기 지휘가 명령을 끊음: 80 ms 뒤 목표 고정, 300 ms 뒤 안전 정지 | [png](docs/figures/timelines/scenario-policy-dies.png) |
-| [scenario-no-support.mp4](media/videos/scenario-no-support.mp4) | 놓을 자리가 식탁 밖: 받침을 느끼지 못해 쥔 채 멈추고 사람을 부름 | [png](docs/figures/timelines/scenario-no-support.png) |
-| [scenario-device-fault.mp4](media/videos/scenario-device-fault.mp4) | 옮기는 중 장치 고장: 비상 정지(모터가 꺼져 물체가 떨어짐) | [png](docs/figures/timelines/scenario-device-fault.png) |
-| [scenario-bad-perception.mp4](media/videos/scenario-bad-perception.mp4) | 촬영이 연달아 실패: 움직이지 않고 정지 | [png](docs/figures/timelines/scenario-bad-perception.png) |
-| [grasp-egg.mp4](media/videos/grasp-egg.mp4) | 달걀, 약한 힘 등급, 마찰 0.7 | [png](docs/figures/timelines/grasp-egg.png) |
-| [grasp-bulb.mp4](media/videos/grasp-bulb.mp4) | 전구, 약한 힘 등급, 마찰 0.7 | [png](docs/figures/timelines/grasp-bulb.png) |
-| [grasp-strawberry.mp4](media/videos/grasp-strawberry.mp4) | 딸기, 약한 힘 등급, 마찰 0.7 | [png](docs/figures/timelines/grasp-strawberry.png) |
-| [grasp-grape.mp4](media/videos/grasp-grape.mp4) | 포도, 약한 힘 등급, 마찰 1.0 (옮기다 한 번 떨어뜨리고 다시 집음) | [png](docs/figures/timelines/grasp-grape.png) |
-| [grasp-chopstick-round.mp4](media/videos/grasp-chopstick-round.mp4) | 둥근 젓가락(지름 6 mm)을 받침에서 집어 다른 받침에 놓기 | [png](docs/figures/timelines/grasp-chopstick-round.png) |
-| [grasp-chopstick-square.mp4](media/videos/grasp-chopstick-square.mp4) | 각진 젓가락(7 mm), 받침 위 | [png](docs/figures/timelines/grasp-chopstick-square.png) |
-| [coin-flip.mp4](media/videos/coin-flip.mp4) | 엄지로 동전 튕기기: 83 mm 올라가며 두 바퀴 뒤집힘(느린 화면) |  |
-| [coin-flip-speed-limited.mp4](media/videos/coin-flip-speed-limited.mp4) | 엄지 속도를 15 rad/s 이하로 제한하고 따로 찾은 동작: 86 mm 올라가며 2바퀴 뒤집힘 |  |
-| [coin-flick-first-search.mp4](media/videos/coin-flick-first-search.mp4) | 처음 찾은 동작: 239 mm 올라가지만 뒤집히지 않음(돌며 흔들림) |  |
-| [coin-flick-first-search-limited.mp4](media/videos/coin-flick-first-search-limited.mp4) | 처음 찾은 방식으로 엄지 속도를 제한해 따로 찾은 동작 |  |
-| [baoding-open-loop.mp4](media/videos/baoding-open-loop.mp4) | 공 두 개, 정해진 동작: 한 시작 조건에서 499° (공이 튀어 오름) |  |
-| [baoding-open-loop-alternative.mp4](media/videos/baoding-open-loop-alternative.mp4) | 공 두 개, 다른 정해진 동작: 정확한 시작에서 301°, 시작을 옮긴 10회 중 1회는 두 공을 손에 둔 채 한 바퀴를 넘김(732°) |  |
-| [baoding-feedback-mpc.mp4](media/videos/baoding-feedback-mpc.mp4) | 공 두 개, 피드백 제어: 던지지 않고 굴리지만 150° 근처에서 멈춤 |  |
-| [pencil-palm-spin.mp4](media/videos/pencil-palm-spin.mp4) | 손바닥 위 연필: 36° 돌고 멈춤 |  |
-| [pencil-roll.mp4](media/videos/pencil-roll.mp4) | 엄지와 손가락 사이에서 연필 굴리기: 약 140° 뒤 튕겨 나감 |  |
+미리보기는 이 페이지에서 바로 재생된다. 누르면 원본 영상(MP4, 960×720)이 열린다.
+
+**잡아 옮기기**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/pick-place-box.mp4"><img src="media/previews/pick-place-box.gif" width="100%" alt="pick-place-box"></a><br><sub>상자 45 mm, 보통 힘 등급: 집어 옮겨 내려놓기<br><a href="media/videos/pick-place-box.mp4">pick-place-box.mp4</a> · <a href="docs/figures/timelines/pick-place-box.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pick-place-cylinder.mp4"><img src="media/previews/pick-place-cylinder.gif" width="100%" alt="pick-place-cylinder"></a><br><sub>원통 지름 45 mm, 보통 힘 등급<br><a href="media/videos/pick-place-cylinder.mp4">pick-place-cylinder.mp4</a> · <a href="docs/figures/timelines/pick-place-cylinder.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pick-place-sphere.mp4"><img src="media/previews/pick-place-sphere.gif" width="100%" alt="pick-place-sphere"></a><br><sub>공 지름 55 mm, 약한 힘 등급<br><a href="media/videos/pick-place-sphere.mp4">pick-place-sphere.mp4</a> · <a href="docs/figures/timelines/pick-place-sphere.png">진행 그래프</a></sub></td>
+</tr>
+</table>
+
+**고장 상황**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-nominal.mp4"><img src="media/previews/scenario-nominal.gif" width="100%" alt="scenario-nominal"></a><br><sub>고장 상황: 정상 실행<br><a href="media/videos/scenario-nominal.mp4">scenario-nominal.mp4</a> · <a href="docs/figures/timelines/scenario-nominal.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-empty-grasp.mp4"><img src="media/previews/scenario-empty-grasp.gif" width="100%" alt="scenario-empty-grasp"></a><br><sub>쥐기 직전에 물체를 치움: 빈손으로 닫음, 복구 1회, 정지<br><a href="media/videos/scenario-empty-grasp.mp4">scenario-empty-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-empty-grasp.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-moved-before-grasp.mp4"><img src="media/previews/scenario-moved-before-grasp.gif" width="100%" alt="scenario-moved-before-grasp"></a><br><sub>쥐기 직전에 물체를 옮김: 다시 보고 옮겨진 자리에서 집음<br><a href="media/videos/scenario-moved-before-grasp.mp4">scenario-moved-before-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-moved-before-grasp.png">진행 그래프</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-heavy.mp4"><img src="media/previews/scenario-heavy.gif" width="100%" alt="scenario-heavy"></a><br><sub>0.8 kg 상자: 잰 무게로 힘을 올려 봄, 내려놓고 옮기지 않음<br><a href="media/videos/scenario-heavy.mp4">scenario-heavy.mp4</a> · <a href="docs/figures/timelines/scenario-heavy.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-lost-in-carry.mp4"><img src="media/previews/scenario-lost-in-carry.gif" width="100%" alt="scenario-lost-in-carry"></a><br><sub>옮기는 중에 물체가 빠짐: 알아채고 손을 풀고 다시 집음<br><a href="media/videos/scenario-lost-in-carry.mp4">scenario-lost-in-carry.mp4</a> · <a href="docs/figures/timelines/scenario-lost-in-carry.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-thermal-in-carry.mp4"><img src="media/previews/scenario-thermal-in-carry.gif" width="100%" alt="scenario-thermal-in-carry"></a><br><sub>옮기는 중 관절 86 °C: 내려놓고 손을 풀고 정지<br><a href="media/videos/scenario-thermal-in-carry.mp4">scenario-thermal-in-carry.mp4</a> · <a href="docs/figures/timelines/scenario-thermal-in-carry.png">진행 그래프</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-hot-before-grasp.mp4"><img src="media/previews/scenario-hot-before-grasp.gif" width="100%" alt="scenario-hot-before-grasp"></a><br><sub>쥐기 전 81 °C: 쥐지 않고 정지<br><a href="media/videos/scenario-hot-before-grasp.mp4">scenario-hot-before-grasp.mp4</a> · <a href="docs/figures/timelines/scenario-hot-before-grasp.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-policy-dies.mp4"><img src="media/previews/scenario-policy-dies.gif" width="100%" alt="scenario-policy-dies"></a><br><sub>다가가기 지휘가 명령을 끊음: 80 ms 뒤 목표 고정, 300 ms 뒤 안전 정지<br><a href="media/videos/scenario-policy-dies.mp4">scenario-policy-dies.mp4</a> · <a href="docs/figures/timelines/scenario-policy-dies.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-no-support.mp4"><img src="media/previews/scenario-no-support.gif" width="100%" alt="scenario-no-support"></a><br><sub>놓을 자리가 식탁 밖: 받침을 느끼지 못해 쥔 채 멈추고 사람을 부름<br><a href="media/videos/scenario-no-support.mp4">scenario-no-support.mp4</a> · <a href="docs/figures/timelines/scenario-no-support.png">진행 그래프</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/scenario-device-fault.mp4"><img src="media/previews/scenario-device-fault.gif" width="100%" alt="scenario-device-fault"></a><br><sub>옮기는 중 장치 고장: 비상 정지(모터가 꺼져 물체가 떨어짐)<br><a href="media/videos/scenario-device-fault.mp4">scenario-device-fault.mp4</a> · <a href="docs/figures/timelines/scenario-device-fault.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/scenario-bad-perception.mp4"><img src="media/previews/scenario-bad-perception.gif" width="100%" alt="scenario-bad-perception"></a><br><sub>촬영이 연달아 실패: 움직이지 않고 정지<br><a href="media/videos/scenario-bad-perception.mp4">scenario-bad-perception.mp4</a> · <a href="docs/figures/timelines/scenario-bad-perception.png">진행 그래프</a></sub></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+**깨지기 쉬운 물체와 작은 물체**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/grasp-egg.mp4"><img src="media/previews/grasp-egg.gif" width="100%" alt="grasp-egg"></a><br><sub>달걀, 약한 힘 등급, 마찰 0.7<br><a href="media/videos/grasp-egg.mp4">grasp-egg.mp4</a> · <a href="docs/figures/timelines/grasp-egg.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-bulb.mp4"><img src="media/previews/grasp-bulb.gif" width="100%" alt="grasp-bulb"></a><br><sub>전구, 약한 힘 등급, 마찰 0.7<br><a href="media/videos/grasp-bulb.mp4">grasp-bulb.mp4</a> · <a href="docs/figures/timelines/grasp-bulb.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-strawberry.mp4"><img src="media/previews/grasp-strawberry.gif" width="100%" alt="grasp-strawberry"></a><br><sub>딸기, 약한 힘 등급, 마찰 0.7<br><a href="media/videos/grasp-strawberry.mp4">grasp-strawberry.mp4</a> · <a href="docs/figures/timelines/grasp-strawberry.png">진행 그래프</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/grasp-grape.mp4"><img src="media/previews/grasp-grape.gif" width="100%" alt="grasp-grape"></a><br><sub>포도, 약한 힘 등급, 마찰 1.0 (옮기다 한 번 떨어뜨리고 다시 집음)<br><a href="media/videos/grasp-grape.mp4">grasp-grape.mp4</a> · <a href="docs/figures/timelines/grasp-grape.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-chopstick-round.mp4"><img src="media/previews/grasp-chopstick-round.gif" width="100%" alt="grasp-chopstick-round"></a><br><sub>둥근 젓가락(지름 6 mm)을 받침에서 집어 다른 받침에 놓기<br><a href="media/videos/grasp-chopstick-round.mp4">grasp-chopstick-round.mp4</a> · <a href="docs/figures/timelines/grasp-chopstick-round.png">진행 그래프</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/grasp-chopstick-square.mp4"><img src="media/previews/grasp-chopstick-square.gif" width="100%" alt="grasp-chopstick-square"></a><br><sub>각진 젓가락(7 mm), 받침 위<br><a href="media/videos/grasp-chopstick-square.mp4">grasp-chopstick-square.mp4</a> · <a href="docs/figures/timelines/grasp-chopstick-square.png">진행 그래프</a></sub></td>
+</tr>
+</table>
+
+**손 안 조작(손바닥을 위로)**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/coin-flip.mp4"><img src="media/previews/coin-flip.gif" width="100%" alt="coin-flip"></a><br><sub>엄지로 동전 튕기기: 83 mm 올라가며 두 바퀴 뒤집힘(느린 화면)<br><a href="media/videos/coin-flip.mp4">coin-flip.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/coin-flip-speed-limited.mp4"><img src="media/previews/coin-flip-speed-limited.gif" width="100%" alt="coin-flip-speed-limited"></a><br><sub>엄지 속도를 15 rad/s 이하로 제한하고 따로 찾은 동작: 86 mm 올라가며 2바퀴 뒤집힘<br><a href="media/videos/coin-flip-speed-limited.mp4">coin-flip-speed-limited.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/coin-flick-first-search.mp4"><img src="media/previews/coin-flick-first-search.gif" width="100%" alt="coin-flick-first-search"></a><br><sub>처음 찾은 동작: 239 mm 올라가지만 뒤집히지 않음(돌며 흔들림)<br><a href="media/videos/coin-flick-first-search.mp4">coin-flick-first-search.mp4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/coin-flick-first-search-limited.mp4"><img src="media/previews/coin-flick-first-search-limited.gif" width="100%" alt="coin-flick-first-search-limited"></a><br><sub>처음 찾은 방식으로 엄지 속도를 제한해 따로 찾은 동작<br><a href="media/videos/coin-flick-first-search-limited.mp4">coin-flick-first-search-limited.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/baoding-open-loop.mp4"><img src="media/previews/baoding-open-loop.gif" width="100%" alt="baoding-open-loop"></a><br><sub>공 두 개, 정해진 동작: 한 시작 조건에서 499° (공이 튀어 오름)<br><a href="media/videos/baoding-open-loop.mp4">baoding-open-loop.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/baoding-open-loop-alternative.mp4"><img src="media/previews/baoding-open-loop-alternative.gif" width="100%" alt="baoding-open-loop-alternative"></a><br><sub>공 두 개, 다른 정해진 동작: 정확한 시작에서 301°, 시작을 옮긴 10회 중 1회는 두 공을 손에 둔 채 한 바퀴를 넘김(732°)<br><a href="media/videos/baoding-open-loop-alternative.mp4">baoding-open-loop-alternative.mp4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="media/videos/baoding-feedback-mpc.mp4"><img src="media/previews/baoding-feedback-mpc.gif" width="100%" alt="baoding-feedback-mpc"></a><br><sub>공 두 개, 피드백 제어: 던지지 않고 굴리지만 150° 근처에서 멈춤<br><a href="media/videos/baoding-feedback-mpc.mp4">baoding-feedback-mpc.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pencil-palm-spin.mp4"><img src="media/previews/pencil-palm-spin.gif" width="100%" alt="pencil-palm-spin"></a><br><sub>손바닥 위 연필: 36° 돌고 멈춤<br><a href="media/videos/pencil-palm-spin.mp4">pencil-palm-spin.mp4</a></sub></td>
+<td width="33%" valign="top"><a href="media/videos/pencil-roll.mp4"><img src="media/previews/pencil-roll.gif" width="100%" alt="pencil-roll"></a><br><sub>엄지와 손가락 사이에서 연필 굴리기: 약 140° 뒤 튕겨 나감<br><a href="media/videos/pencil-roll.mp4">pencil-roll.mp4</a></sub></td>
+</tr>
+</table>
+
 
 진행 그래프에는 단계, 손가락마다의 상태, 명령한 닫는 토크와 실제로 건 토크, 물체에 걸린 실제 접촉력, 팔이 느낀
 무게의 추정이 시간에 따라 나온다(그래프의 글자는 영어). 에피소드의 기록은 `results/episodes/<영상 이름>/result.json`이다.
@@ -237,10 +278,7 @@ python docs/graphs/src/make_graphs.py                            # results/의 �
 | 자료 | 가져온 것 | 쓰인 곳 |
 |---|---|---|
 | **Wuji Hand 2.2** [5] — 제조사 문서와 시뮬레이션 모델(참고 손) | 관절 임피던스(MIT 모드) 명령, 제어 주기, 토크 상한, 온도 한계, 우리 손 대신 쓴 MJCF 모델 | MuJoCo 구현(`handctl/hal/sim_mujoco.py`), 매개변수(`handctl/params.py`) |
-| **MuJoCo** [6] — E. Todorov, T. Erez, Y. Tassa, IROS 2012 | 물리 시뮬레이션(버전 4.0.1) | `handctl/hal/sim_mujoco.py` |
-| **교차 엔트로피 방법** [7] — P.-T. de Boer 외, Annals of Operations Research 134, 2005 | 정해진 손가락 동작 탐색 | `handctl/inhand/search.py` |
-| **MPPI** [8] — G. Williams 외, ICRA 2017; **PDDM** [9] — A. Nagabandi 외, CoRL 2019 | 시간 상관 잡음을 쓰는 표본 기반 예측 제어, 공 두 개(Baoding) 과제 | `handctl/inhand/mpc.py`, `handctl/inhand/baoding_mpc.py` |
-| 손상 한계 [10–12] — Křivánek 외 2016(달걀 파괴 하중), Simeonovová·Buchar 2004, Rajendran S 외 arXiv:2207.12552(딸기 쥐는 힘) | 가정한 손상 한계의 참고값 | `handctl/tools/run_episode.py`, [extra tasks](docs/extra-tasks.md) 6절 |
+| 손상 한계 [6, 7] — Křivánek 외 2016(달걀 파괴 하중), Rajendran S 외 arXiv:2207.12552(딸기 쥐는 힘) | 가정한 손상 한계의 참고값 | `handctl/tools/run_episode.py`, [extra tasks](docs/extra-tasks.md) 6절 |
 
 **여기서 새로 설계한 것(어느 자료에도 없음):** 항상 켜진 힘 상한, 강한 힘 등급과 등급별 수치, 시험 들기로 확인하는
 파지 성립, 가속 보상을 하는 운반, 받침 접촉을 느껴야 내려놓기, 물체를 들고 있을지 모르면 손을 펴지 않는 원칙과 복구·안전
@@ -266,23 +304,11 @@ python docs/graphs/src/make_graphs.py                            # results/의 �
 5. Wuji Technology. *wuji-description*: robot model description of the Wuji Hand (URDF, MJCF, USD), including the
    Wuji Hand 2.2 model used here. MIT License. [GitHub](https://github.com/wuji-technology/wuji-description) ·
    [documentation](https://docs.wuji.tech)
-6. E. Todorov, T. Erez, Y. Tassa. *MuJoCo: A physics engine for model-based control.* IEEE/RSJ IROS 2012,
-   pp. 5026–5033. [doi:10.1109/IROS.2012.6386109](https://doi.org/10.1109/IROS.2012.6386109) · software:
-   [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) (Apache License 2.0; version 4.0.1 used here)
-7. P.-T. de Boer, D. P. Kroese, S. Mannor, R. Y. Rubinstein. *A Tutorial on the Cross-Entropy Method.* Annals of
-   Operations Research 134(1), 19–67, 2005. [doi:10.1007/s10479-005-5724-z](https://doi.org/10.1007/s10479-005-5724-z)
-8. G. Williams et al. *Information Theoretic MPC for Model-Based Reinforcement Learning.* IEEE ICRA 2017.
-   [doi:10.1109/ICRA.2017.7989202](https://doi.org/10.1109/ICRA.2017.7989202)
-9. A. Nagabandi, K. Konolige, S. Levine, V. Kumar. *Deep Dynamics Models for Learning Dexterous Manipulation.*
-   CoRL 2019, PMLR 100:1101–1112. [arXiv:1909.11652](https://arxiv.org/abs/1909.11652)
-10. I. Křivánek, L. Máchal, L. Tunka. *The Effect of Hen Breeds on the Egg Response to the Non Destructive Impact.*
-    Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 1191–1198, 2016.
-    [doi:10.11118/actaun201664041191](https://doi.org/10.11118/actaun201664041191)
-11. J. Simeonovová, J. Buchar. *On the identification of the eggshell elastic properties under quasistatic
-    compression.* Acta Univ. Agric. Silvic. Mendelianae Brun. 52(5), 73–82, 2004.
-    [doi:10.11118/actaun200452050073](https://doi.org/10.11118/actaun200452050073)
-12. V. Rajendran S et al. *Peduncle Gripping and Cutting Force for Strawberry Harvesting Robotic End-effector
-    Design.* arXiv:2207.12552, 2022. [arXiv](https://arxiv.org/abs/2207.12552) (딸기를 멍들이지 않는 힘은 이 논문이
+6. I. Křivánek, L. Máchal, L. Tunka. *The Effect of Hen Breeds on the Egg Response to the Non Destructive Impact.*
+   Acta Univ. Agric. Silvic. Mendelianae Brun. 64(4), 1191–1198, 2016.
+   [doi:10.11118/actaun201664041191](https://doi.org/10.11118/actaun201664041191)
+7. V. Rajendran S et al. *Peduncle Gripping and Cutting Force for Strawberry Harvesting Robotic End-effector
+   Design.* arXiv:2207.12552, 2022. [arXiv](https://arxiv.org/abs/2207.12552) (딸기를 멍들이지 않는 힘은 이 논문이
     인용한 Dimeas 외 2013에서 가져왔다)
 
 ### 출처 표기
@@ -292,7 +318,7 @@ python docs/graphs/src/make_graphs.py                            # results/의 �
   넣지 않았다.
 - [docs/notes/grit/](docs/notes/grit/)의 노트는 GRIT 공개 코드 [1](MIT 라이선스, © 2026 juju0111)를 읽고 정리한 것이다
   (파일 이름, 설정값, 줄 번호). `handctl/`에는 GRIT 코드를 넣지 않았다.
-- 시뮬레이션은 MuJoCo [6](Apache License 2.0)로 했다.
+- 시뮬레이션은 MuJoCo 4.0.1(Apache License 2.0)로 했다.
 - [1]과 [5]의 라이선스 전문은 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있다. 결과, 그래프, 구조도, 영상은 모두
   이 프로젝트에서 만들었다.
 
