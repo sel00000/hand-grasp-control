@@ -12,9 +12,9 @@ evaluation in MuJoCo 4.0.1. **Everything here was run in simulation only; nothin
 
 This **4 min 12 s** GIF plays 16 complete recordings in sequence. The hand picks up and places 12 objects, flips a coin twice in the air under two thumb-speed settings, and recovers from two disturbances to finish delivery. The inline GIF has the same running time at a lower frame rate. The coin clips retain their original slow motion.
 
-<p align="center"><a href="media/success/full-tasks.gif?raw=1"><img src="media/success/full-tasks-inline.gif" width="540" alt="Sixteen complete MuJoCo recordings covering pick-and-place, coin flips and recovery"></a></p>
+<p align="center"><a href="media/success/full-tasks.gif"><img src="media/success/full-tasks-inline.gif" width="540" alt="Sixteen complete MuJoCo recordings covering pick-and-place, coin flips and recovery"></a></p>
 
-[Full-frame GIF](media/success/full-tasks.gif?raw=1) · [Seek through the MP4](media/success/full-tasks.mp4) · [Results and graphs by material](#household-pick-and-place-by-material)
+[Full-frame GIF](media/success/full-tasks.gif) · [Seek through the MP4](media/success/full-tasks.mp4) · [Results and graphs by material](#household-pick-and-place-by-material)
 
 | Start | Task | Full GIFs by object or trial |
 |---|---|---|

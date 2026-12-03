@@ -12,9 +12,9 @@
 
 물체를 집어 목표에 놓은 12편, 동전을 공중에서 두 바퀴 뒤집은 2편, 물체를 다시 집어 운반을 마친 2편을 **4분 12초** GIF 하나로 이어 붙였다. 각 시연은 첫 장면부터 마지막 장면까지 재생된다. README에서는 같은 길이의 경량 GIF가 재생된다. 동전 두 장면은 원본 슬로모션이다.
 
-<p align="center"><a href="media/success/full-tasks.gif?raw=1"><img src="media/success/full-tasks-inline.gif" width="540" alt="생활 물체, 기본 도형, 작은 물체를 옮기고 동전을 튕긴 뒤 두 가지 운반 복구를 시연하는 연속 GIF"></a></p>
+<p align="center"><a href="media/success/full-tasks.gif"><img src="media/success/full-tasks-inline.gif" width="540" alt="생활 물체, 기본 도형, 작은 물체를 옮기고 동전을 튕긴 뒤 두 가지 운반 복구를 시연하는 연속 GIF"></a></p>
 
-[모든 프레임이 담긴 연속 GIF](media/success/full-tasks.gif?raw=1) · [원하는 장면으로 이동하기 (MP4)](media/success/full-tasks.mp4) · [재료별 결과와 그래프](#생활-물체-pick-and-place)
+[모든 프레임이 담긴 연속 GIF](media/success/full-tasks.gif) · [원하는 장면으로 이동하기 (MP4)](media/success/full-tasks.mp4) · [재료별 결과와 그래프](#생활-물체-pick-and-place)
 
 | 시작 | 과제 | 개별 전체 GIF |
 |---|---|---|
