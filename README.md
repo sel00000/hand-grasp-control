@@ -17,6 +17,7 @@ evaluation in MuJoCo 4.0.1. **Everything here was run in simulation only; nothin
 
 - [What is here](#what-is-here)
 - [Results](#results)
+  - [Household pick-and-place by material](#household-pick-and-place-by-material)
 - [Videos](#videos)
 - [How it works](#how-it-works)
 - [Pipeline](#pipeline)
@@ -130,6 +131,81 @@ These tasks are outside the grasp–carry–place design; finger motions were se
 
 ![Coin flip robustness](docs/graphs/coin-flip-robustness.png)
 ![Two balls](docs/graphs/baoding-rotation.png)
+
+### Household pick-and-place by material
+
+An upright AA battery and a sponge each completed **60/60** tabletop transfers. The hand lifted the crumpled tissue in **59/60** trials and completed the transfer in **2/60**.
+
+The left Wuji Hand 2.2 simulation ran 420 bare-table trials and 40 additional trials varying the support or the cable grasp point. Each tabletop object and pose was tested across two force classes (GENTLE, FIRM) and three nominal friction coefficients (0.5, 0.7, 1.0), with 10 trials per combination.
+
+Pick and pick-and-place use all trials as their denominator. Place uses the trials in which the hand began opening at the target. A dash means the release stage was never reached.
+
+| Material class | Object and pose on the table | Pick | Place | Pick-and-place |
+|---|---|---:|---:|---:|
+| Rigid objects | AA battery · upright | 60/60 | 60/60 | **60/60** |
+| Rigid objects | AA battery · lying | 0/60 | — | **0/60** |
+| Rigid objects | Bottle cap | 0/60 | — | **0/60** |
+| Deformable objects | Sponge | 60/60 | 60/60 | **60/60** |
+| Deformable objects | Crumpled tissue | 59/60 | 2/26 | **2/60** |
+| Cable harness | Charging cable · mid-span | 0/60 | — | **0/60** |
+| Brittle objects | Potato chip | 0/60 | — | **0/60** |
+
+![Pick, place and full-transfer outcomes by friction and force class](docs/graphs/household/pick-place.png)
+
+[Totals by material](results/household/materials.csv) · [Counts by condition](results/household/conditions.csv) · [Trial records and scoring rules](results/household/README.md)
+
+Each GIF plays the **entire recording** for seed 3000, GENTLE, nominal friction 0.7. Click to open it at 640 × 480. A 0.56 s recording includes the planning stop and the settling period.
+
+#### Rigid objects
+
+The planner stopped before the hand moved toward the horizontal battery. The fingertips contacted the cap in all 60 trials, but the cap failed the test lift.
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>AA battery · upright</strong><br><a href="media/household/rigid/aa-battery-upright.gif"><img src="media/household/rigid/aa-battery-upright.gif" width="100%" alt="AA battery · upright"></a><br>Placed at the target<br><a href="media/household/rigid/aa-battery-upright.gif">Full GIF (14.80 s)</a> · <a href="docs/figures/timelines/household/rigid/aa-battery-upright.png">Timeline</a></td>
+<td width="33%" valign="top"><strong>AA battery · lying</strong><br><a href="media/household/rigid/aa-battery-lying.gif"><img src="media/household/rigid/aa-battery-lying.gif" width="100%" alt="AA battery · lying"></a><br>Stopped during planning<br><a href="media/household/rigid/aa-battery-lying.gif">Full GIF (0.56 s)</a> · <a href="docs/figures/timelines/household/rigid/aa-battery-lying.png">Timeline</a></td>
+<td width="33%" valign="top"><strong>Bottle cap</strong><br><a href="media/household/rigid/bottle-cap.gif"><img src="media/household/rigid/bottle-cap.gif" width="100%" alt="Bottle cap"></a><br>Fingertips touched the cap. Test lift failed.<br><a href="media/household/rigid/bottle-cap.gif">Full GIF (9.92 s)</a> · <a href="docs/figures/timelines/household/rigid/bottle-cap.png">Timeline</a></td>
+</tr>
+</table>
+
+#### Deformable objects
+
+Peak compression of the sponge, summed over its two moving faces, ranged from 8.69–8.94 mm with GENTLE and 12.69–13.46 mm with FIRM. The last panel of each timeline shows compression.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Sponge</strong><br><a href="media/household/deformable/sponge.gif"><img src="media/household/deformable/sponge.gif" width="100%" alt="Sponge"></a><br>Compressed during transport and placed at the target<br><a href="media/household/deformable/sponge.gif">Full GIF (14.32 s)</a> · <a href="docs/figures/timelines/household/deformable/sponge.png">Timeline</a></td>
+<td width="50%" valign="top"><strong>Crumpled tissue</strong><br><a href="media/household/deformable/tissue-wad.gif"><img src="media/household/deformable/tissue-wad.gif" width="100%" alt="Crumpled tissue"></a><br>Picked up, then stopped when support could not be confirmed<br><a href="media/household/deformable/tissue-wad.gif">Full GIF (60.40 s)</a> · <a href="docs/figures/timelines/household/deformable/tissue-wad.png">Timeline</a></td>
+</tr>
+</table>
+
+#### Cable harness
+
+The 4 mm cable could not be picked up at mid-span on 15 mm rests (0/10) or by the connector on the table (0/10). On rests the hand contacted the connector in all 10 trials and raised it 112 mm in the recorded trial. Part of the cable touched a support during transport in every trial, so whole-cable transfers scored 0/10.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Charging cable, mid-span · table</strong><br><a href="media/household/cable-harness/midspan-table.gif"><img src="media/household/cable-harness/midspan-table.gif" width="100%" alt="Charging cable, mid-span · table"></a><br>Stopped during planning<br><a href="media/household/cable-harness/midspan-table.gif">Full GIF (0.56 s)</a> · <a href="docs/figures/timelines/household/cable-harness/midspan-table.png">Timeline</a></td>
+<td width="50%" valign="top"><strong>Charging cable, mid-span · rests</strong><br><a href="media/household/cable-harness/midspan-rests.gif"><img src="media/household/cable-harness/midspan-rests.gif" width="100%" alt="Charging cable, mid-span · rests"></a><br>Stopped during planning<br><a href="media/household/cable-harness/midspan-rests.gif">Full GIF (0.56 s)</a> · <a href="docs/figures/timelines/household/cable-harness/midspan-rests.png">Timeline</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Charging cable, connector · table</strong><br><a href="media/household/cable-harness/connector-table.gif"><img src="media/household/cable-harness/connector-table.gif" width="100%" alt="Charging cable, connector · table"></a><br>Stopped during planning<br><a href="media/household/cable-harness/connector-table.gif">Full GIF (0.56 s)</a> · <a href="docs/figures/timelines/household/cable-harness/connector-table.png">Timeline</a></td>
+<td width="50%" valign="top"><strong>Charging cable, connector · rests</strong><br><a href="media/household/cable-harness/connector-rests.gif"><img src="media/household/cable-harness/connector-rests.gif" width="100%" alt="Charging cable, connector · rests"></a><br>The connector moved while part of the cable touched a support<br><a href="media/household/cable-harness/connector-rests.gif">Full GIF (14.08 s)</a> · <a href="docs/figures/timelines/household/cable-harness/connector-rests.png">Timeline</a></td>
+</tr>
+</table>
+
+#### Brittle objects
+
+On 15 mm rests the hand lifted the chip in 8/10 trials and placed it in the one trial that reached release. One hand link applied 1.227 N in that trial. Nine trials exceeded the assumed 1 N damage limit and full transfers scored 0/10. The fracture strength of a physical chip has not been measured.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Potato chip · table</strong><br><a href="media/household/brittle/potato-chip-table.gif"><img src="media/household/brittle/potato-chip-table.gif" width="100%" alt="Potato chip · table"></a><br>Stopped during planning<br><a href="media/household/brittle/potato-chip-table.gif">Full GIF (0.56 s)</a> · <a href="docs/figures/timelines/household/brittle/potato-chip-table.png">Timeline</a></td>
+<td width="50%" valign="top"><strong>Potato chip · rests</strong><br><a href="media/household/brittle/potato-chip-rests.gif"><img src="media/household/brittle/potato-chip-rests.gif" width="100%" alt="Potato chip · rests"></a><br>Lifted and lost. The assumed damage load was exceeded.<br><a href="media/household/brittle/potato-chip-rests.gif">Full GIF (21.68 s)</a> · <a href="docs/figures/timelines/household/brittle/potato-chip-rests.png">Timeline</a></td>
+</tr>
+</table>
+
+![Peak hand and support loads per chip trial](docs/graphs/household/chip-forces.png)
 
 ## Videos
 
@@ -383,6 +459,7 @@ sources, [docs/references.md](docs/references.md) says so claim by claim.
 - The vision checks are answered by the simulation from object positions (with noise and 30 % unanswered checks in
   rough conditions), not by a camera.
 - Objects are rigid; squeezing and bruising of soft fruit are not modelled.
+  The household benchmark adds compression along the grasp axis for the sponge and tissue, and bending joints for the cable.
 - The in-hand results hold for exact start conditions in simulation; none is ready for a real hand.
 - Most in-hand records (two balls, pencil, the first coin search) were made with the hand–object friction at the
   pads' 1.0, because MuJoCo uses the larger friction of two touching bodies; only the coin flip and the feedback

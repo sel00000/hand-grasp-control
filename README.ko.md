@@ -14,6 +14,8 @@
 
 ## 무엇이 들어 있나
 
+- [생활 물체 Pick-and-place 결과와 재료별 전체 GIF](#생활-물체-pick-and-place)
+
 - **설계 문서**(영어): [아키텍처](docs/architecture.md), [상세 설계](docs/design.md)(단계 순서, 힘 조절, 의사코드,
   검토 이력, 구현하며 바뀐 것), [파이프라인](docs/pipeline.md)(학습, 보정, 데이터, 평가, 이정표),
   [참고자료와 근거](docs/references.md), [추가 과제 결과](docs/extra-tasks.md).
@@ -109,6 +111,81 @@
 
 ![동전](docs/graphs/coin-flip-robustness.ko.png)
 ![공 두 개](docs/graphs/baoding-rotation.ko.png)
+
+### 생활 물체 Pick-and-place
+
+세워 둔 AA 건전지와 스펀지는 평평한 식탁에서 각각 **60/60회** 들어 옮겨 놓았다. 휴지 뭉치는 **59/60회** 들었고 목표에 놓기까지 성공한 시도는 **2/60회**였다.
+
+Wuji Hand 2.2 왼손 모형으로 식탁 위 420회, 받침과 케이블 파지 위치를 바꾼 조건에서 40회를 추가로 시험했다. 식탁 시험은 물체·자세마다 두 힘 등급(GENTLE, FIRM)과 세 마찰계수(0.5, 0.7, 1.0)를 조합해 10회씩 실행했다.
+
+Pick과 Pick-and-place의 분모는 전체 시행이다. Place의 분모는 목표에서 손을 펴기 시작한 시행이며, —는 그 단계에 도달한 시도가 없었다는 뜻이다.
+
+| 재료군 | 식탁 위 물체·자세 | Pick | Place | Pick-and-place |
+|---|---|---:|---:|---:|
+| 강체 | AA 건전지 · 세움 | 60/60 | 60/60 | **60/60** |
+| 강체 | AA 건전지 · 눕힘 | 0/60 | — | **0/60** |
+| 강체 | 페트병 뚜껑 | 0/60 | — | **0/60** |
+| 유연체 | 스펀지 | 60/60 | 60/60 | **60/60** |
+| 유연체 | 휴지 뭉치 | 59/60 | 2/26 | **2/60** |
+| 케이블 하네스 | 충전 케이블 · 선 중앙 | 0/60 | — | **0/60** |
+| 취성물 | 감자칩 | 0/60 | — | **0/60** |
+
+![힘·마찰 조건별 Pick, Place 및 전체 운반 성공 횟수](docs/graphs/household/pick-place.ko.png)
+
+[재료군별 CSV](results/household/materials.csv) · [조건별 CSV](results/household/conditions.csv) · [원자료와 판정 기준](results/household/README.md)
+
+아래 GIF는 모두 GENTLE, 설정 마찰계수 0.7, 시드 3000의 **전체 녹화**다. 누르면 원본 크기(640 × 480)로 열린다. 0.56초 영상은 계획 단계에서 멈춘 뒤 장면이 안정될 때까지의 기록이다.
+
+#### 강체
+
+눕힌 건전지는 손이 움직이기 전에 계획이 종료됐다. 뚜껑은 60회 모두 손끝이 닿았지만 시험 들기를 통과하지 못했다.
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>AA 건전지 · 세움</strong><br><a href="media/household/rigid/aa-battery-upright.gif"><img src="media/household/rigid/aa-battery-upright.gif" width="100%" alt="AA 건전지 · 세움"></a><br>목표에 내려놓음<br><a href="media/household/rigid/aa-battery-upright.gif">전체 GIF (14.80초)</a> · <a href="docs/figures/timelines/household/rigid/aa-battery-upright.png">시간 그래프</a></td>
+<td width="33%" valign="top"><strong>AA 건전지 · 눕힘</strong><br><a href="media/household/rigid/aa-battery-lying.gif"><img src="media/household/rigid/aa-battery-lying.gif" width="100%" alt="AA 건전지 · 눕힘"></a><br>계획 단계에서 멈춤<br><a href="media/household/rigid/aa-battery-lying.gif">전체 GIF (0.56초)</a> · <a href="docs/figures/timelines/household/rigid/aa-battery-lying.png">시간 그래프</a></td>
+<td width="33%" valign="top"><strong>페트병 뚜껑</strong><br><a href="media/household/rigid/bottle-cap.gif"><img src="media/household/rigid/bottle-cap.gif" width="100%" alt="페트병 뚜껑"></a><br>손끝 접촉 후 시험 들기 실패<br><a href="media/household/rigid/bottle-cap.gif">전체 GIF (9.92초)</a> · <a href="docs/figures/timelines/household/rigid/bottle-cap.png">시간 그래프</a></td>
+</tr>
+</table>
+
+#### 유연체
+
+스펀지의 두 면이 안으로 눌린 최대 거리의 합은 약한 힘에서 8.69–8.94 mm, 보통 힘에서 12.69–13.46 mm였다. 시간 그래프의 마지막 패널에 눌림 거리가 표시된다.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>스펀지</strong><br><a href="media/household/deformable/sponge.gif"><img src="media/household/deformable/sponge.gif" width="100%" alt="스펀지"></a><br>눌린 상태로 옮겨 목표에 내려놓음<br><a href="media/household/deformable/sponge.gif">전체 GIF (14.32초)</a> · <a href="docs/figures/timelines/household/deformable/sponge.png">시간 그래프</a></td>
+<td width="50%" valign="top"><strong>휴지 뭉치</strong><br><a href="media/household/deformable/tissue-wad.gif"><img src="media/household/deformable/tissue-wad.gif" width="100%" alt="휴지 뭉치"></a><br>들어 올린 뒤 받침을 확인하지 못해 정지<br><a href="media/household/deformable/tissue-wad.gif">전체 GIF (60.40초)</a> · <a href="docs/figures/timelines/household/deformable/tissue-wad.png">시간 그래프</a></td>
+</tr>
+</table>
+
+#### 케이블 하네스
+
+지름 4 mm인 선 중앙은 15 mm 받침에서도 0/10회였다. 커넥터를 노린 식탁 시험은 0/10회였다. 받침 위 커넥터는 10회 모두 손이 닿았고 대표 시도에서 112 mm 올라갔다. 운반 중 케이블 일부가 지지면에 닿아 케이블 전체를 들어 옮긴 횟수는 0/10회였다.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>충전 케이블 선 중앙 · 식탁</strong><br><a href="media/household/cable-harness/midspan-table.gif"><img src="media/household/cable-harness/midspan-table.gif" width="100%" alt="충전 케이블 선 중앙 · 식탁"></a><br>계획 단계에서 멈춤<br><a href="media/household/cable-harness/midspan-table.gif">전체 GIF (0.56초)</a> · <a href="docs/figures/timelines/household/cable-harness/midspan-table.png">시간 그래프</a></td>
+<td width="50%" valign="top"><strong>충전 케이블 선 중앙 · 받침</strong><br><a href="media/household/cable-harness/midspan-rests.gif"><img src="media/household/cable-harness/midspan-rests.gif" width="100%" alt="충전 케이블 선 중앙 · 받침"></a><br>계획 단계에서 멈춤<br><a href="media/household/cable-harness/midspan-rests.gif">전체 GIF (0.56초)</a> · <a href="docs/figures/timelines/household/cable-harness/midspan-rests.png">시간 그래프</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>충전 케이블 커넥터 · 식탁</strong><br><a href="media/household/cable-harness/connector-table.gif"><img src="media/household/cable-harness/connector-table.gif" width="100%" alt="충전 케이블 커넥터 · 식탁"></a><br>계획 단계에서 멈춤<br><a href="media/household/cable-harness/connector-table.gif">전체 GIF (0.56초)</a> · <a href="docs/figures/timelines/household/cable-harness/connector-table.png">시간 그래프</a></td>
+<td width="50%" valign="top"><strong>충전 케이블 커넥터 · 받침</strong><br><a href="media/household/cable-harness/connector-rests.gif"><img src="media/household/cable-harness/connector-rests.gif" width="100%" alt="충전 케이블 커넥터 · 받침"></a><br>커넥터가 움직이는 동안 선 일부가 지지면에 닿음<br><a href="media/household/cable-harness/connector-rests.gif">전체 GIF (14.08초)</a> · <a href="docs/figures/timelines/household/cable-harness/connector-rests.png">시간 그래프</a></td>
+</tr>
+</table>
+
+#### 취성물
+
+15 mm 받침에서는 감자칩을 8/10회 들었고, 놓기를 시도한 1회는 목표에 내려놓았다. 그 시도에서 손 마디 하나가 가한 최대 힘은 1.227 N이었다. 10회 중 9회가 가정한 손상 하중 1 N을 넘었고 전체 성공은 0/10회였다. 실제 파손 강도는 미측정이다.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>감자칩 · 식탁</strong><br><a href="media/household/brittle/potato-chip-table.gif"><img src="media/household/brittle/potato-chip-table.gif" width="100%" alt="감자칩 · 식탁"></a><br>계획 단계에서 멈춤<br><a href="media/household/brittle/potato-chip-table.gif">전체 GIF (0.56초)</a> · <a href="docs/figures/timelines/household/brittle/potato-chip-table.png">시간 그래프</a></td>
+<td width="50%" valign="top"><strong>감자칩 · 받침</strong><br><a href="media/household/brittle/potato-chip-rests.gif"><img src="media/household/brittle/potato-chip-rests.gif" width="100%" alt="감자칩 · 받침"></a><br>들어 올린 뒤 놓침. 가정한 손상 하중 초과<br><a href="media/household/brittle/potato-chip-rests.gif">전체 GIF (21.68초)</a> · <a href="docs/figures/timelines/household/brittle/potato-chip-rests.png">시간 그래프</a></td>
+</tr>
+</table>
+
+![시도별 감자칩 손·받침 최대 하중](docs/graphs/household/chip-forces.ko.png)
 
 ## 영상
 
@@ -329,6 +406,7 @@ python docs/graphs/src/make_graphs.py                            # results/의 �
 - 학습 정책이 아직 없다(다가가 쥐기는 스크립트). 팔 모델이 없다(손목 자세 서보가 팔을 대신한다).
 - 시각 확인의 답은 카메라가 아니라 시뮬레이션이 물체 위치로 만든다(거친 조건에서는 잡음과 30 % 무응답).
 - 물체는 강체다. 무른 과일의 눌림과 멍은 계산하지 않는다.
+  생활 물체 추가 시험에서는 스펀지·휴지의 파지 방향 눌림과 케이블 관절의 굽힘을 모형화했다.
 - 손 안 조작 결과는 시뮬레이션의 정확한 시작 조건에서만 성립한다. 실물로 옮길 수준이 아니다.
 - 손 안 조작 기록의 대부분(공 두 개, 연필, 동전의 처음 찾은 동작)은 손–물체 마찰이 손끝 값 1.0인 상태에서 얻었다
   (MuJoCo는 닿은 둘 가운데 큰 마찰을 쓴다). 물체의 마찰을 손 접촉에 실제로 적용한 것은 동전 뒤집기와 피드백 제어의

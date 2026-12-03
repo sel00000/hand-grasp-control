@@ -1,0 +1,49 @@
+{
+ "success": false,
+ "phase": "SAFE",
+ "sub": "S4",
+ "safe_reason": "no plan",
+ "t_end": 0.20000000000000015,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.08,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   0.12,
+   "P2_PLAN -> SAFE/S0 (no plan)"
+  ],
+  [
+   0.16,
+   "SAFE/S0 -> SAFE/S4"
+  ]
+ ],
+ "events": [],
+ "metrics": {
+  "placed": null,
+  "object_final": [
+   -0.0013,
+   -0.0034,
+   0.4031
+  ],
+  "peak_contact": 0.0,
+  "peak_support": 0.018,
+  "touching_at_release": null,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": null,
+  "damage_force": 1.0,
+  "damaged": false,
+  "picked_up": false,
+  "peak_force_any": 0.0,
+  "release_attempted": false,
+  "supported_final": true,
+  "final_hand_contact_N": 0.0,
+  "place_success": false,
+  "clean_transfer": false
+ }
+}

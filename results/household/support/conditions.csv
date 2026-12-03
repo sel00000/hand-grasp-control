@@ -1,0 +1,5 @@
+﻿object,category,label,force_class,mu_set,trials,hand_contact,picked_up,release_attempted,place_success,clean_transfer,completed,initial_no_plan,carry_drop_trials,limit_exceeded,max_hand_link_N,max_support_N,max_compression_mm
+charging_cable_raised,케이블 하네스,충전 케이블 · 선 중앙 · 받침,GENTLE,0.7,10,0,0,0,0,0,0,10,0,,0.0,0.16,
+charging_cable_plug,케이블 하네스,충전 케이블 · 커넥터 · 식탁,GENTLE,0.7,10,0,0,0,0,0,0,10,0,,0.0,0.159,
+charging_cable_plug_raised,케이블 하네스,충전 케이블 · 커넥터 · 받침,GENTLE,0.7,10,10,0,10,0,0,0,0,10,,1.345,0.478,
+potato_chip_raised,취성물,감자칩 · 받침,GENTLE,0.7,10,10,8,1,1,0,0,0,6,9,1.227,2.891,

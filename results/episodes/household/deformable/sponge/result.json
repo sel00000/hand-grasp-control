@@ -1,0 +1,211 @@
+{
+ "success": true,
+ "phase": "DONE",
+ "sub": "",
+ "safe_reason": null,
+ "t_end": 13.959999999997702,
+ "transitions": [
+  [
+   0.04,
+   "P0_READY -> P1_PERCEIVE"
+  ],
+  [
+   0.08,
+   "P1_PERCEIVE -> P2_PLAN"
+  ],
+  [
+   0.12,
+   "P2_PLAN -> P3_REACH"
+  ],
+  [
+   1.16,
+   "P3_REACH -> P4_GRASP"
+  ],
+  [
+   4.16,
+   "P4_GRASP -> P5_SECURE/P5a"
+  ],
+  [
+   4.4,
+   "P5_SECURE/P5a -> P5_SECURE/P5b"
+  ],
+  [
+   4.96,
+   "P5_SECURE/P5b -> P5_SECURE/P5c"
+  ],
+  [
+   5.36,
+   "P5_SECURE/P5c -> P6_LIFT"
+  ],
+  [
+   6.36,
+   "P6_LIFT -> P7_CARRY"
+  ],
+  [
+   7.68,
+   "P7_CARRY -> P8_PLACE"
+  ],
+  [
+   11.6,
+   "P8_PLACE -> P9_RELEASE"
+  ],
+  [
+   13.12,
+   "P9_RELEASE -> P10_RETREAT"
+  ],
+  [
+   13.92,
+   "P10_RETREAT -> DONE"
+  ]
+ ],
+ "events": [
+  [
+   3.784,
+   "CONTACT_ONSET",
+   2
+  ],
+  [
+   3.794,
+   "CONTACT_ONSET",
+   1
+  ],
+  [
+   3.8,
+   "CONTACT_ONSET",
+   0
+  ],
+  [
+   3.906,
+   "CONTACT_CONFIRMED",
+   2
+  ],
+  [
+   3.916,
+   "CONTACT_CONFIRMED",
+   1
+  ],
+  [
+   3.922,
+   "CONTACT_CONFIRMED",
+   0
+  ],
+  [
+   11.373,
+   "SUPPORT_CONTACT",
+   null
+  ],
+  [
+   12.498,
+   "RELEASED",
+   1
+  ],
+  [
+   12.69,
+   "RELEASED",
+   2
+  ],
+  [
+   13.086,
+   "RELEASED",
+   0
+  ]
+ ],
+ "metrics": {
+  "placed": true,
+  "object_final": [
+   0.1976,
+   0.0963,
+   0.4179
+  ],
+  "peak_contact": 1.127,
+  "peak_support": 1.295,
+  "touching_at_release": true,
+  "dropped_in_carry": false,
+  "carry_drops": 0,
+  "release_drop": -0.0001,
+  "picked_up": true,
+  "peak_compression_mm": 8.79,
+  "P4_GRASP_s": 3.0,
+  "P4_GRASP_f_mean": [
+   0.284,
+   0.163,
+   0.148,
+   0.0,
+   0.0
+  ],
+  "P4_GRASP_f_max": [
+   1.018,
+   0.58,
+   0.545,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_s": 1.2,
+  "P5_SECURE_f_mean": [
+   0.991,
+   0.549,
+   0.458,
+   0.0,
+   0.0
+  ],
+  "P5_SECURE_f_max": [
+   1.031,
+   0.611,
+   0.517,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_s": 1.0,
+  "P6_LIFT_f_mean": [
+   0.994,
+   0.527,
+   0.467,
+   0.0,
+   0.0
+  ],
+  "P6_LIFT_f_max": [
+   1.007,
+   0.546,
+   0.479,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_s": 1.32,
+  "P7_CARRY_f_mean": [
+   1.001,
+   0.515,
+   0.49,
+   0.0,
+   0.0
+  ],
+  "P7_CARRY_f_max": [
+   1.028,
+   0.54,
+   0.547,
+   0.0,
+   0.0
+  ],
+  "P8_PLACE_s": 3.92,
+  "P8_PLACE_f_mean": [
+   1.003,
+   0.508,
+   0.499,
+   0.0,
+   0.0
+  ],
+  "P8_PLACE_f_max": [
+   1.123,
+   0.536,
+   0.633,
+   0.0,
+   0.0
+  ],
+  "carry_slip_mm": 1.48,
+  "peak_force_any": 1.123,
+  "release_attempted": true,
+  "supported_final": true,
+  "final_hand_contact_N": 0.0,
+  "place_success": true,
+  "clean_transfer": true
+ }
+}
