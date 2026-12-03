@@ -393,4 +393,4 @@ sources, [docs/references.md](docs/references.md) says so claim by claim.
 
 ## Authors
 
-DongGi Lee, Kyung-Bo Kim
+Dong-Gi Lee, Kyung-Bo Kim
