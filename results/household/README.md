@@ -10,6 +10,8 @@ MuJoCo 4.0.1 · Wuji Hand 2.2 left-hand model · 2026-12-03
 | [Support and connector trials](support/sweep.json) · [condition counts](support/conditions.csv) | 4 additional setups × 10 seeds = 40. Cable mid-span on rests, connector on table and on rests, and chip on rests |
 | [Episode records and 100 Hz signals](../episodes/household/) · [timelines](../../docs/figures/timelines/household/) · [full GIFs](../../media/household/) | GENTLE, nominal friction 0.7, seed 3000. Each recording preserves every frame at 640 × 480 and 12.5 fps |
 
+The success gallery also includes a full replay of an existing tissue-wad trial (GENTLE, nominal friction 0.7, seed 3007). It counts once in the 420 tabletop trials. 휴지 뭉치 성공 시드의 전체 영상과 그래프도 볼 수 있다. [Full GIF](../../media/household/deformable/tissue-wad-success-3007.gif) · [Trial record](../episodes/household/deformable/tissue-wad-success-3007/trial.json) · [Timeline](../../docs/figures/timelines/household/deformable/tissue-wad-success-3007.png)
+
 ## Conditions · 시험 조건
 
 The tabletop trials use seeds 3000–3009, lateral start offsets of ±10 mm per axis, a ±15% change in true mass, and ±10% variation around nominal sliding friction (0.5, 0.7 or 1.0). The commanded force per force-controlled finger is 0.5 N for GENTLE and 1.0 N for FIRM. The target on the 400 mm-high table is 200 mm along x and 100 mm along y from the nominal starting position. The comparison uses 15 mm-high rests at both pickup and placement, or the connector as the grasp point on the bare table. Those trials use GENTLE and nominal friction 0.7.

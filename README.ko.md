@@ -1,5 +1,3 @@
-![잡아 옮기기 제어 구조](docs/figures/architecture.ko.png)
-
 # hand-grasp-control
 
 사람 손 모양 로봇 손이 물체를 집어 들고, 옮기고, 내려놓게 하는 제어 구조다. 최근 논문 네 편과 GRIT 코드를 참고해
@@ -8,12 +6,68 @@
 
 [English README](README.md) · 설계 문서는 영어로만 올렸다(`docs/`).
 
+![잡아 옮기기 제어 구조](docs/figures/architecture.ko.png)
+
+## 성공한 과제 전체 영상
+
+물체를 집어 목표에 놓은 12편, 동전을 공중에서 두 바퀴 뒤집은 2편, 물체를 다시 집어 운반을 마친 2편을 **4분 12초** GIF 하나로 이어 붙였다. 각 시연은 첫 장면부터 마지막 장면까지 재생된다. README에서는 같은 길이의 경량 GIF가 재생된다. 동전 두 장면은 원본 슬로모션이다.
+
+<p align="center"><a href="media/success/full-tasks.gif?raw=1"><img src="media/success/full-tasks-inline.gif" width="540" alt="생활 물체, 기본 도형, 작은 물체를 옮기고 동전을 튕긴 뒤 두 가지 운반 복구를 시연하는 연속 GIF"></a></p>
+
+[모든 프레임이 담긴 연속 GIF](media/success/full-tasks.gif?raw=1) · [원하는 장면으로 이동하기 (MP4)](media/success/full-tasks.mp4) · [재료별 결과와 그래프](#생활-물체-pick-and-place)
+
+| 시작 | 과제 | 개별 전체 GIF |
+|---|---|---|
+| 0:00 | 생활 물체 · 강체 | [세운 AA 건전지](media/household/rigid/aa-battery-upright.gif) |
+| 0:14.80 | 생활 물체 · 유연체 | [스펀지](media/household/deformable/sponge.gif) · [휴지 뭉치](media/household/deformable/tissue-wad-success-3007.gif) |
+| 1:11.12 | 기본 도형 | [상자](media/success/shapes/pick-place-box.gif) · [원통](media/success/shapes/pick-place-cylinder.gif) · [공](media/success/shapes/pick-place-sphere.gif) |
+| 1:51.92 | 작거나 깨지기 쉬운 물체 | [전구](media/success/small-objects/grasp-bulb.gif) · [달걀](media/success/small-objects/grasp-egg.gif) · [포도](media/success/small-objects/grape-success-3005.gif) · [딸기](media/success/small-objects/grasp-strawberry.gif) |
+| 2:49.96 | 받침 위 젓가락 | [둥근 젓가락](media/success/small-objects/grasp-chopstick-round.gif) · [각진 젓가락](media/success/small-objects/grasp-chopstick-square.gif) |
+| 3:18.84 | 손 안 조작 | [동전 튕기기 · 83 mm](media/success/in-hand/coin-flip.gif) · [엄지 15 rad/s 제한 · 86 mm](media/success/in-hand/coin-flip-speed-limited.gif) |
+| 3:29.64 | 복구 후 운반 | [이동한 물체 다시 집기](media/success/scenarios/scenario-moved-before-grasp.gif) · [운반 중 낙하 후 다시 집기](media/success/scenarios/scenario-lost-in-carry.gif) |
+
+세운 건전지와 스펀지는 식탁 시험에서 각각 60/60회, 휴지 뭉치는 2/60회 목표에 놓았다. 영상에 나온 휴지 뭉치와 포도는 성공했던 시드로 다시 녹화했다.
+
+<details>
+<summary>휴지 뭉치와 포도 성공 시도의 그래프·원본·판정</summary>
+
+| 물체 | 시드 | 설정 마찰계수 | 시연 기록 |
+|---|---:|---:|---|
+| 휴지 뭉치 | 3007 | 0.7 | [운반 중 낙하 0회](results/episodes/household/deformable/tissue-wad-success-3007/trial.json) · [시간 그래프](docs/figures/timelines/household/deformable/tissue-wad-success-3007.png) · [원본 MP4](media/success/originals/tissue-3007.mp4) |
+| 포도 | 3005 | 1.0 | [운반 중 낙하 0회](results/episodes/grasp-grape-success-3005/trial.json) · [시간 그래프](docs/figures/timelines/grasp-grape-success-3005.png) · [원본 MP4](media/success/originals/grape-3005.mp4) |
+
+</details>
+
+<details>
+<summary>정상·복구·보호 정지 시나리오 11개 전체 GIF와 판정</summary>
+
+각 시나리오는 표에 적은 동작을 수행하면 통과한다.
+
+| 시나리오 전체 GIF | 기록에서 확인한 동작 |
+|---|---|
+| [정상 운반](media/success/shapes/pick-place-box.gif) | [상자를 목표에 놓음](results/episodes/scenario-nominal/scenario.json) |
+| [이동한 물체 다시 집기](media/success/scenarios/scenario-moved-before-grasp.gif) | [첫 시도가 빗나간 뒤 물체를 다시 찾아 놓음](results/episodes/scenario-moved-before-grasp/scenario.json) |
+| [운반 중 낙하 후 다시 집기](media/success/scenarios/scenario-lost-in-carry.gif) | [낙하를 감지하고 물러난 뒤 다시 집어 놓음](results/episodes/scenario-lost-in-carry/scenario.json) |
+| [인식 실패](media/success/scenarios/scenario-bad-perception.gif) | [손을 움직이기 전에 정지](results/episodes/scenario-bad-perception/scenario.json) |
+| [잡기 전 과열](media/success/scenarios/scenario-hot-before-grasp.gif) | [물체에 닿기 전에 정지](results/episodes/scenario-hot-before-grasp/scenario.json) |
+| [빈손 파지](media/success/scenarios/scenario-empty-grasp.gif) | [빈손을 확인하고 재시도한 뒤 손을 편 채 정지](results/episodes/scenario-empty-grasp/scenario.json) |
+| [중량 초과](media/success/scenarios/scenario-heavy.gif) | [물체를 식탁 위에 둔 채 정지](results/episodes/scenario-heavy/scenario.json) |
+| [명령 중단](media/success/scenarios/scenario-policy-dies.gif) | [명령이 끊긴 것을 감지하고 정지](results/episodes/scenario-policy-dies/scenario.json) |
+| [운반 중 과열](media/success/scenarios/scenario-thermal-in-carry.gif) | [물체를 식탁에 내려놓고 손을 폄](results/episodes/scenario-thermal-in-carry/scenario.json) |
+| [놓을 곳에 받침 없음](media/success/scenarios/scenario-no-support.gif) | [물체를 계속 쥐고 작업자를 호출](results/episodes/scenario-no-support/scenario.json) |
+| [장치 고장](media/success/scenarios/scenario-device-fault.gif) | [비상 정지로 팔을 멈추고 작업자를 호출](results/episodes/scenario-device-fault/scenario.json) |
+
+</details>
+
+눕힌 건전지, 페트병 뚜껑, 충전 케이블, 감자칩은 집어 옮겨 놓기 전 과정을 통과한 시도가 0회였다. 공 두 개의 연속 굴리기와 연필 한 바퀴 돌리기의 측정값도 아래에 있다. [생활 물체 벤치마크](results/household/README.md) · [손 안 조작 결과](#손-안-조작손바닥을-위로)
+
 > **손에 대하여.** 이 프로젝트의 손은 Wuji Hand 2.2를 참고해 우리가 만든 사람 손 모양의 로봇 손이다. 우리 손의
 > 모델이 완성될 때까지 시뮬레이션과 인터페이스는 임시로 Wuji Hand 2.2 형식(왼손의 관절 배치 20개, 구동기 한계,
 > 제조사 시뮬레이션 모델)을 따른다. 이 저장소에서 Wuji라고 적은 곳은 그 참고 손과 그 문서를 가리킨다.
 
 ## 무엇이 들어 있나
 
+- [성공한 과제 전체 영상](#성공한-과제-전체-영상)
 - [생활 물체 Pick-and-place 결과와 재료별 전체 GIF](#생활-물체-pick-and-place)
 
 - **설계 문서**(영어): [아키텍처](docs/architecture.md), [상세 설계](docs/design.md)(단계 순서, 힘 조절, 의사코드,

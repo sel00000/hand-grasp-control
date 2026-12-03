@@ -1,5 +1,3 @@
-![Architecture of the grasp–carry–place control stack](docs/figures/architecture.png)
-
 # hand-grasp-control
 
 A control stack that lets an anthropomorphic robot hand pick an object up, carry it and put it down: an architecture and a
@@ -8,6 +6,61 @@ evaluation in MuJoCo 4.0.1. **Everything here was run in simulation only; nothin
 
 [한국어 README](README.ko.md)
 
+![Architecture of the grasp–carry–place control stack](docs/figures/architecture.png)
+
+## Successful task recordings
+
+This **4 min 12 s** GIF plays 16 complete recordings in sequence. The hand picks up and places 12 objects, flips a coin twice in the air under two thumb-speed settings, and recovers from two disturbances to finish delivery. The inline GIF has the same running time at a lower frame rate. The coin clips retain their original slow motion.
+
+<p align="center"><a href="media/success/full-tasks.gif?raw=1"><img src="media/success/full-tasks-inline.gif" width="540" alt="Sixteen complete MuJoCo recordings covering pick-and-place, coin flips and recovery"></a></p>
+
+[Full-frame GIF](media/success/full-tasks.gif?raw=1) · [Seek through the MP4](media/success/full-tasks.mp4) · [Results and graphs by material](#household-pick-and-place-by-material)
+
+| Start | Task | Full GIFs by object or trial |
+|---|---|---|
+| 0:00 | Household · rigid | [Upright AA battery](media/household/rigid/aa-battery-upright.gif) |
+| 0:14.80 | Household · deformable | [Sponge](media/household/deformable/sponge.gif) · [Tissue wad](media/household/deformable/tissue-wad-success-3007.gif) |
+| 1:11.12 | Basic shapes | [Box](media/success/shapes/pick-place-box.gif) · [Cylinder](media/success/shapes/pick-place-cylinder.gif) · [Sphere](media/success/shapes/pick-place-sphere.gif) |
+| 1:51.92 | Small or fragile objects | [Light bulb](media/success/small-objects/grasp-bulb.gif) · [Egg](media/success/small-objects/grasp-egg.gif) · [Grape](media/success/small-objects/grape-success-3005.gif) · [Strawberry](media/success/small-objects/grasp-strawberry.gif) |
+| 2:49.96 | Chopsticks on rests | [Round chopstick](media/success/small-objects/grasp-chopstick-round.gif) · [Square chopstick](media/success/small-objects/grasp-chopstick-square.gif) |
+| 3:18.84 | In-hand manipulation | [Coin flip · 83 mm](media/success/in-hand/coin-flip.gif) · [Thumb capped at 15 rad/s · 86 mm](media/success/in-hand/coin-flip-speed-limited.gif) |
+| 3:29.64 | Recovery and delivery | [Regrasp a moved object](media/success/scenarios/scenario-moved-before-grasp.gif) · [Recover a dropped object](media/success/scenarios/scenario-lost-in-carry.gif) |
+
+On the tabletop, the upright battery and sponge each reached the target in 60/60 trials. The tissue wad did so in 2/60. The tissue and grape recordings replay successful seeds from the original benchmarks.
+
+<details>
+<summary>Timelines, original videos and scores for the tissue and grape replays</summary>
+
+| Object | Seed | Nominal friction | Episode record |
+|---|---:|---:|---|
+| Tissue wad | 3007 | 0.7 | [Zero carry drops](results/episodes/household/deformable/tissue-wad-success-3007/trial.json) · [Timeline](docs/figures/timelines/household/deformable/tissue-wad-success-3007.png) · [Original MP4](media/success/originals/tissue-3007.mp4) |
+| Grape | 3005 | 1.0 | [Zero carry drops](results/episodes/grasp-grape-success-3005/trial.json) · [Timeline](docs/figures/timelines/grasp-grape-success-3005.png) · [Original MP4](media/success/originals/grape-3005.mp4) |
+
+</details>
+
+<details>
+<summary>Full GIFs and checks for all 11 normal, recovery and protective-stop scenarios</summary>
+
+Each scenario passed the response checks linked below.
+
+| Full scenario GIF | Verified response |
+|---|---|
+| [Normal operation](media/success/shapes/pick-place-box.gif) | [Places the box at the target](results/episodes/scenario-nominal/scenario.json) |
+| [Regrasp a moved object](media/success/scenarios/scenario-moved-before-grasp.gif) | [Finds the moved object on the second attempt and places it](results/episodes/scenario-moved-before-grasp/scenario.json) |
+| [Recover a dropped object](media/success/scenarios/scenario-lost-in-carry.gif) | [Detects the drop, backs off, regrasps and delivers](results/episodes/scenario-lost-in-carry/scenario.json) |
+| [Perception failure](media/success/scenarios/scenario-bad-perception.gif) | [Stops before the hand moves](results/episodes/scenario-bad-perception/scenario.json) |
+| [Hot before grasp](media/success/scenarios/scenario-hot-before-grasp.gif) | [Stops before touching the object](results/episodes/scenario-hot-before-grasp/scenario.json) |
+| [Empty grasp](media/success/scenarios/scenario-empty-grasp.gif) | [Detects an empty grasp, retries and stops with the hand open](results/episodes/scenario-empty-grasp/scenario.json) |
+| [Overweight object](media/success/scenarios/scenario-heavy.gif) | [Leaves the load on the table and stops](results/episodes/scenario-heavy/scenario.json) |
+| [Command loss](media/success/scenarios/scenario-policy-dies.gif) | [Detects the loss of commands and stops](results/episodes/scenario-policy-dies/scenario.json) |
+| [Overheating in transit](media/success/scenarios/scenario-thermal-in-carry.gif) | [Sets the object on the table and opens the hand](results/episodes/scenario-thermal-in-carry/scenario.json) |
+| [Missing support](media/success/scenarios/scenario-no-support.gif) | [Holds the object and calls the operator](results/episodes/scenario-no-support/scenario.json) |
+| [Device fault](media/success/scenarios/scenario-device-fault.gif) | [Triggers an emergency stop, halts the arm and calls the operator](results/episodes/scenario-device-fault/scenario.json) |
+
+</details>
+
+The horizontal battery, bottle cap, charging cable and potato chip each had zero complete transfers. The results below also report how far the two balls rolled and the pencil turned. [Household benchmark](results/household/README.md) · [In-hand results](#in-hand-manipulation-palm-up)
+
 > **About the hand.** The hand in this project is our own anthropomorphic hand, designed with reference to the
 > Wuji Hand 2.2. Until our own model is finished, the simulation and the interfaces temporarily follow the
 > Wuji Hand 2.2 format: the left hand's joint layout (20 joints), actuator limits and the manufacturer's simulation
@@ -15,6 +68,7 @@ evaluation in MuJoCo 4.0.1. **Everything here was run in simulation only; nothin
 
 ## Contents
 
+- [Successful task recordings](#successful-task-recordings)
 - [What is here](#what-is-here)
 - [Results](#results)
   - [Household pick-and-place by material](#household-pick-and-place-by-material)
